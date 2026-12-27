@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Baut index.html aus mastodon.csv."""
+"""Builds index.html from mastodon.csv."""
 import csv
 import json
 
@@ -16,11 +16,11 @@ with open("mastodon.csv", encoding="utf-8") as f:
 apps.sort(key=lambda a: a["name"].lower())
 
 html = """<!DOCTYPE html>
-<html lang="de">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Flathub Apps mit Mastodon-Account</title>
+<title>Flathub Apps with a Mastodon Account</title>
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#0b1020;color:#e8ecf8;font-family:Arial,sans-serif;padding:28px 18px}
@@ -44,13 +44,13 @@ button.active{background:#7c5cff;border-color:#7c5cff;color:#fff;font-weight:bol
 </head>
 <body>
 <div class="wrap">
-<h1>🐘 Flathub Apps mit Mastodon-Account</h1>
+<h1>🐘 Flathub Apps with a Mastodon Account</h1>
 <p class="sub" id="count"></p>
-<input id="search" type="search" placeholder="App suchen, zum Beispiel Gajim...">
+<input id="search" type="search" placeholder="Search for an app, for example Gajim...">
 <div class="filters">
-<button data-filter="alle" class="active">Alle</button>
-<button data-filter="App">Nur App-Accounts</button>
-<button data-filter="Entwickler">Nur Entwickler</button>
+<button data-filter="alle" class="active">All</button>
+<button data-filter="App">App accounts only</button>
+<button data-filter="Entwickler">Developers only</button>
 </div>
 <div id="list"></div>
 </div>
@@ -62,16 +62,16 @@ function profileUrl(a){const p=a.split("@").filter(Boolean);return "https://"+p[
 function render(){
 const q=search.value.toLowerCase();
 const shown=apps.filter(a=>(filter==="alle"||a.typ===filter)&&(a.name+" "+a.account).toLowerCase().includes(q));
-document.getElementById("count").textContent=shown.length+" von "+apps.length+" Accounts werden gezeigt";
+document.getElementById("count").textContent="Showing "+shown.length+" of "+apps.length+" accounts";
 list.innerHTML=shown.length?shown.map(a=>`
 <div class="card"><div>
-<span class="name">${a.name}</span><span class="tag">${a.typ}</span>
+<span class="name">${a.name}</span><span class="tag">${a.typ==="Entwickler"?"Developer":a.typ}</span>
 <div class="id">${a.id}</div>
 <div class="account"><a href="${profileUrl(a.account)}" target="_blank">${a.account}</a></div>
 </div><div class="actions">
-<button onclick="navigator.clipboard.writeText('${a.account}');this.textContent='Kopiert!'">Kopieren</button>
+<button onclick="navigator.clipboard.writeText('${a.account}');this.textContent='Copied!'">Copy</button>
 <a href="https://flathub.org/apps/${a.id}" target="_blank">Flathub</a>
-</div></div>`).join(""):'<div class="empty">Keine App gefunden.</div>';
+</div></div>`).join(""):'<div class="empty">No app found.</div>';
 }
 search.oninput=render;
 document.querySelectorAll(".filters button").forEach(b=>{b.onclick=()=>{
@@ -88,4 +88,4 @@ html = html.replace("__APPS__", json.dumps(apps, ensure_ascii=False))
 with open("index.html", "w", encoding="utf-8") as f:
     f.write(html)
 
-print(f"Fertig: {len(apps)} Accounts in index.html geschrieben.")
+print(f"Done: {len(apps)} accounts written to index.html.")
