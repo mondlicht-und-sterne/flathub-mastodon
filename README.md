@@ -1,2 +1,2 @@
 # flathub-mastodon
-mastodon accounts of flathub apps list
+https://mondlicht-und-sterne.github.io/flathub-mastodon/
