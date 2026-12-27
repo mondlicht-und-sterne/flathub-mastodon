@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>flathub-mastodon</title>
+<title>Flathub Apps mit Mastodon-Account</title>
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#0b1020;color:#e8ecf8;font-family:Arial,sans-serif;padding:28px 18px}
@@ -27,7 +27,7 @@ button.active{background:#7c5cff;border-color:#7c5cff;color:#fff;font-weight:bol
 </head>
 <body>
 <div class="wrap">
-<h1>flathub-mastodon</h1>
+<h1>🐘 Flathub Apps mit Mastodon-Account</h1>
 <p class="sub" id="count"></p>
 <input id="search" type="search" placeholder="App suchen, zum Beispiel Gajim...">
 <div class="filters">
@@ -38,14 +38,7 @@ button.active{background:#7c5cff;border-color:#7c5cff;color:#fff;font-weight:bol
 <div id="list"></div>
 </div>
 <script>
-const apps=[
-{name:"Bazaar",id:"io.github.kolunmi.Bazaar",typ:"Entwickler",account:"@kolunmi@hachyderm.io"},
-{name:"Bazaar",id:"io.github.kolunmi.Bazaar",typ:"Entwickler",account:"@AlexanderVanhee@mastodon.social"},
-{name:"Element",id:"im.riot.Riot",typ:"App",account:"@element@mastodon.matrix.org"},
-{name:"Gajim",id:"org.gajim.Gajim",typ:"App",account:"@gajim@fosstodon.org"},
-{name:"LibreLinkUpDesktop",id:"io.github.CrazyMarvin.LibreLinkUpDesktop",typ:"Entwickler",account:"@CrazyMarvinApps@fosstodon.org"},
-{name:"Vinyl",id:"page.codeberg.M23Snezhok.Vinyl",typ:"Entwickler",account:"@M23SNEZHOK@mastodon.social"}
-];
+const apps=[{"name": "Bazaar", "id": "io.github.kolunmi.Bazaar", "typ": "Entwickler", "account": "@kolunmi@hachyderm.io"}, {"name": "Bazaar", "id": "io.github.kolunmi.Bazaar", "typ": "Entwickler", "account": "@AlexanderVanhee@mastodon.social"}, {"name": "Element", "id": "im.riot.Riot", "typ": "App", "account": "@element@mastodon.matrix.org"}, {"name": "FeedFlow", "id": "com.prof18.feedflow", "typ": "App", "account": "@feedflowapp@mastodon.social"}, {"name": "Gajim", "id": "org.gajim.Gajim", "typ": "App", "account": "@gajim@fosstodon.org"}, {"name": "LibreLinkUpDesktop", "id": "io.github.CrazyMarvin.LibreLinkUpDesktop", "typ": "Entwickler", "account": "@CrazyMarvinApps@fosstodon.org"}, {"name": "Vinyl", "id": "page.codeberg.M23Snezhok.Vinyl", "typ": "Entwickler", "account": "@M23SNEZHOK@mastodon.social"}];
 let filter="alle";
 const list=document.getElementById("list"),search=document.getElementById("search");
 function profileUrl(a){const p=a.split("@").filter(Boolean);return "https://"+p[1]+"/@"+p[0];}
