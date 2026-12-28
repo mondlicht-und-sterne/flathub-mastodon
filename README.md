@@ -8,7 +8,7 @@ und Entwicklern. So kannst du deinen Lieblings-Apps folgen und
 bekommst Neuigkeiten direkt in deine Timeline, ohne Newsletter
 und ohne Algorithmus.
 
-👉 **Zur Webseite:** Der Link steht oben rechts im Repo unter „About“.
+👉 **Zur Webseite:** https://mondlicht-und-sterne.github.io/flathub-mastodon/
 
 ## So funktioniert es
 
