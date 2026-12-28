@@ -1,304 +1,56 @@
 app_id,app_name,typ,mastodon,quelle,sicherheit
-app.comaps.comaps,CoMaps,App,@CoMaps@floss.social,Webseite,sicher
-app.fluxer.Fluxer,Fluxer,App,@fluxer@social.fluxer.com,Webseite,sicher
-app.organicmaps,Organic Maps,App,@organicmaps@fosstodon.org,Webseite,sicher
-ca.vlacroix.Tally,Tally,App,@vtrlx@mastodon.social,Webseite,prüfen
-ca.vtrlx.Parchment,Parchment,App,@vtrlx@mastodon.social,Webseite,sicher
-ch.dragondreams.deigde,Dragengine IGDE,App,@DragonDreams@mastodon.gamedev.place,Webseite,sicher
-ch.dragondreams.delauncher,Dragengine Launcher,App,@DragonDreams@mastodon.gamedev.place,Webseite,sicher
-chat.simplex.simplex,SimpleX Chat,App,@simplex@mastodon.social,Webseite,sicher
-codes.merritt.adventurelist,Adventure List,App,@merritt@mastodon.social,Webseite,sicher
-com.agatanawrot.karambola,Karambola,App,@holypangolin@mastodon.social,Webseite,prüfen
-com.binarynonsense.acbr,ACBR,App,@binarynonsense@mastodon.social,Webseite,sicher
-com.bitwarden,Bitwarden Password Manager,App,@bitwarden@fosstodon.org,Webseite,sicher
-com.blitterstudio.amiberry,Amiberry,App,@midwan@mastodon.social,Webseite,prüfen
-com.blunix.currency_converter,Currency Converter,App,@blunixgmbh@mastodon.social,Webseite,sicher
-com.boxy_svg.BoxySVG,Boxy SVG,App,@boxysvg@mastodon.social,Webseite,sicher
-com.brave.Browser,Brave,App,@brave@mastodon.social,Webseite,sicher
-com.cassidyjames.clairvoyant,Clairvoyant,App,@cassidy@mastodon.blaede.family,Webseite,sicher
-com.cassidyjames.dippi,Dippi,App,@cassidy@mastodon.blaede.family,Webseite,sicher
-com.cassidyjames.plausible,Tally for Plausible,App,@cassidy@mastodon.blaede.family,Webseite,sicher
-com.collaboraoffice.Office,Collabora Office,App,@CollaboraOffice@mastodon.social,Webseite,sicher
-com.danklinux.dankcalendar,Dux Calendar,App,@DuxLabs@mastodon.social,Webseite,prüfen
-com.fastmail.Fastmail,Fastmail,App,@fastmail@mastodon.social,Webseite,sicher
-com.github.dahenson.agenda,Agenda,App,@brainofdane@hachyderm.io,Webseite,prüfen
-com.github.finefindus.eyedropper,Eyedropper,App,@FineFindus@floss.social,Webseite,sicher
-com.heroicgameslauncher.hgl,Heroic,App,@heroiclauncher@mastodon.social,Webseite,sicher
-com.holypangolin.Animatch,Animatch,App,@holypangolin@mastodon.social,Webseite,sicher
-com.inklestudios.Inky,Inky,App,@joethephish@mastodon.gamedev.place,Webseite,prüfen
-com.inklestudios.Inky,Inky,App,@joningold@mastodon.gamedev.place,Webseite,prüfen
-com.inventwithpython.flippy,Flippy,App,@AlSweigart@mastodon.social,Webseite,prüfen
-com.invoiceninja.InvoiceNinja,Invoice Ninja,App,@invoiceninja@mastodon.social,Webseite,sicher
-com.irealpro.irealpro,iReal Pro,App,@iRealPro@mastodon.social,Webseite,sicher
-com.jetbrains.PyCharm-Community,PyCharm OSS,App,@mkennedy@fosstodon.org,Webseite,prüfen
-com.jetbrains.PyCharm-Professional,PyCharm,App,@mkennedy@fosstodon.org,Webseite,prüfen
-com.kristianduske.TrenchBroom,TrenchBroom,App,@trenchbroom@mastodon.gamedev.place,Webseite,sicher
-com.locomalito.abbayedesmorts,L'Abbaye des morts,App,@locomalito@mastodon.gamedev.place,Webseite,sicher
-com.markwyner.ratio,Ratio,App,@markwyner@mas.to,Webseite,sicher
-com.mikrotik.WinBox,WinBox,App,@mikrotik@mikrotik.social,Webseite,sicher
-com.modrinth.ModrinthApp,Modrinth App,App,@modrinth@mastodon.social,Webseite,sicher
-com.nextcloud.desktopclient.nextcloud,Nextcloud Desktop Client,App,@nextcloud@mastodon.xyz,Webseite,sicher
-com.nonpolynomial.intiface_central,Intiface Central,App,@buttplugio@buttplug.zone,Webseite,prüfen
-com.notesnook.Notesnook,Notesnook,App,@notesnook@fosstodon.org,Webseite,sicher
-com.nuclearplayer.Nuclear,Nuclear,App,@nuclearplayer@fosstodon.org,Webseite,sicher
-com.obsproject.Studio,OBS Studio,App,@OBSProject@mastodon.social,Webseite,sicher
-com.onepassword.OnePassword,1Password,App,@1password@1password.social,Webseite,sicher
-com.orama_interactive.Pixelorama,Pixelorama,App,@Pixelorama@mastodon.art,Webseite,sicher
-com.play0ad.zeroad,0 A.D.,App,@play0ad@mastodon.social,Webseite,sicher
-com.pojtinger.felicitas.Sessions,Sessions,App,@pojntfx@mastodon.social,Webseite,prüfen
-com.poppingmoon.aria,Aria for Misskey,App,@aria_app@misskey.io,Webseite,sicher
-com.poppingmoon.aria,Aria for Misskey,App,@sevenc_nanashi@voskey.icalo.net,Webseite,prüfen
-com.rafaelmardojai.Blanket,Blanket,App,@rafaelmardojai@social.odka.org,Webseite,sicher
-com.rafaelmardojai.SharePreview,Share Preview,App,@rafaelmardojai@social.odka.org,Webseite,sicher
-com.rafaelmardojai.WebfontKitGenerator,Webfont Bundler,App,@rafaelmardojai@social.odka.org,Webseite,sicher
-com.revolutionarygamesstudio.ThriveLauncher,Thrive,App,@Thrive_Game@mastodon.social,Webseite,sicher
-com.sciactive.QuickDAV,QuickDAV,App,@hperrin@port87.social,Webseite,prüfen
-com.shatteredpixel.shatteredpixeldungeon,Shattered Pixel Dungeon,App,@ShatteredPixel@mastodon.gamedev.place,Webseite,sicher
-com.simutrans.Simutrans,Simutrans,App,@simutrans@fosstodon.org,Webseite,sicher
-com.snekstudio.Snekstudio,Snek Studio,App,@ExpiredPopsicle@vt.social,Webseite,prüfen
-com.spacestation14.Launcher,Space Station 14,App,@spacestation14@mastodon.gamedev.place,Webseite,sicher
-com.steamgriddb.SGDBoop,SGDBoop,App,@SteamGridDB@mastodon.gamedev.place,Webseite,sicher
-com.super_productivity.SuperProductivity,Super Productivity,App,@superproductivity@mastodon.social,Webseite,sicher
-com.syntevo.SmartGit,SmartGit,App,@smartgit@techhub.social,Webseite,sicher
-com.syntevo.SmartSynchronize,SmartSynchronize,App,@smartgit@techhub.social,Webseite,prüfen
-com.syntevo.SmartSynchronize,SmartSynchronize,App,@syntevo@techhub.social,Webseite,sicher
-com.tutanota.Tutanota,Tuta (Experimental),App,@Tutanota@mastodon.social,Webseite,sicher
-com.usebottles.bottles,Bottles,App,@usebottles.rss@mastodon.online,Webseite,sicher
-com.usebottles.bottles,Bottles,App,@usebottles@mastodon.online,Webseite,sicher
-com.vivaldi.Vivaldi,Vivaldi,App,@Vivaldi@social.vivaldi.net,Webseite,sicher
-com.vivaldi.Vivaldi,Vivaldi,App,@jon@social.vivaldi.net,Webseite,prüfen
-com.vivaldi.Vivaldi,Vivaldi,App,@mttaggart@infosec.exchange,Webseite,prüfen
-com.zandronum.Zandronum,Zandronum,App,@zandronum@mastodon.gamedev.place,Webseite,sicher
-de.linuxguides.RechnungsAssistent,Rechnungs-Assistent,App,@LinuxGuides@mastodon.social,Webseite,sicher
-de.mediathekview.MediathekView,MediathekView,App,@mediathekview@chirpi.de,Webseite,sicher
-de.nagstamon.nagstamon,Nagstamon,App,@nagstamon@fosstodon.org,Webseite,sicher
-de.schmidhuberj.DieBahn,Railway,App,@schmiddionmobile@fosstodon.org,Webseite,prüfen
-de.schmidhuberj.Flare,Flare,App,@schmiddionmobile@fosstodon.org,Webseite,prüfen
-de.schmidhuberj.tubefeeder,Pipeline,App,@schmiddionmobile@fosstodon.org,Webseite,prüfen
-de.til7701.Puzzled,Puzzled,App,@til7701@mastodon.social,Webseite,sicher
-de.z_ray.OptimusUI,OptimusUI,App,@ZRayEntertainment@mastodon.social,Webseite,sicher
-dev.appoutlet.DisCorkie,DisCorkie,App,@AppOutlet@mastodon.social,Webseite,sicher
-dev.bragefuglseth.Fretboard,Fretboard,App,@bragefuglseth@sunny.garden,Webseite,sicher
-dev.geopjr.Tuba,Tuba,App,@Tuba@floss.social,Webseite,sicher
-dev.linwood.butterfly,Linwood Butterfly,App,@Linwood@floss.social,Webseite,sicher
-dev.linwood.butterfly,Linwood Butterfly,App,@linwood@floss.social,Webseite,sicher
-dev.pulsar_edit.Pulsar,Pulsar,App,@pulsaredit@fosstodon.org,Webseite,sicher
-dev.slimevr.SlimeVR,SlimeVR,App,@SlimeVR@mastodon.social,Webseite,sicher
-es.danirod.Cartero,Cartero,App,@cartero@floss.social,Webseite,sicher
-eu.ad5001.LogarithmPlotter,LogarithmPlotter,App,@Ad5001@fosstodon.org,Webseite,sicher
-eu.binjr.binjr,binjr,App,@binjr@social.binjr.eu,Webseite,sicher
-eu.grimripper.grimripper,Grim Ripper,App,@tanuva@chaos.social,Webseite,prüfen
-eu.opencloud.desktop.opencloud,OpenCloud Desktop,App,@OpenCloud@social.opencloud.eu,Webseite,sicher
-fi.skyjake.Lagrange,Lagrange,App,@jk@skyjake.fi,Webseite,prüfen
-fi.skyjake.Lagrange,Lagrange,App,@lagrange@skyjake.fi,Webseite,sicher
-fm.cancel.Ripcord,Ripcord,App,@cancel@merveilles.town,Webseite,sicher
-fm.reaper.Reaper,Reaper,App,@justin@cockos.net,Webseite,prüfen
-fm.reaper.Reaper,Reaper,App,@reaper@cockos.net,Webseite,sicher
-fm.reaper.Reaper,Reaper,App,@schwa@cockos.net,Webseite,prüfen
-fm.reaper.Reaper,Reaper,App,@schwa@hachyderm.io,Webseite,prüfen
-fr.sgued.bodev,Bodev,App,@sgued@pouet.chapril.org,Webseite,sicher
-fr.sgued.ten_forward,Ten Forward,App,@sgued@pouet.chapril.org,Webseite,sicher
-games.zetsubou.AnAdventurersGallantry,An Adventurer's Gallantry,App,@zetsubougames@social.librem.one,Webseite,sicher
-games.zetsubou.HumanityMustPerish,Humanity Must Perish,App,@zetsubougames@social.librem.one,Webseite,sicher
-games.zetsubou.MaxMassacre,Max Massacre,App,@zetsubougames@social.librem.one,Webseite,sicher
-games.zetsubou.SablesGrimoireDemo,Sable's Grimoire (Demo),App,@zetsubougames@social.librem.one,Webseite,sicher
-games.zetsubou.WanderNoMore,Wander No More,App,@zetsubougames@social.librem.one,Webseite,sicher
-graphics.friction.Friction,Friction,App,@friction@floss.social,Webseite,sicher
-im.dino.Dino,Dino,App,@dino@fosstodon.org,Webseite,sicher
-im.fluffychat.Fluffychat,FluffyChat Matrix Messenger,App,@krille@troet.cafe,Webseite,prüfen
-im.kaidan.kaidan,Kaidan,App,@kaidan@fosstodon.org,Webseite,sicher
-im.pidgin.Pidgin,Pidgin,App,@pidgin@fosstodon.org,Webseite,sicher
-in.cinny.Cinny,Cinny,App,@cinnyapp@fosstodon.org,Webseite,sicher
-io.defn.Franz,Franz,App,@franz_app@hachyderm.io,Webseite,sicher
-io.ente.auth,Ente Auth,App,@ente@fosstodon.org,Webseite,sicher
-io.ente.photos,Ente Photos,App,@ente@fosstodon.org,Webseite,sicher
-io.frama.tractor.carburetor,Carburetor,App,@tractor@defcon.social,Webseite,sicher
-io.freetubeapp.FreeTube,FreeTube,App,@FreeTube@fosstodon.org,Webseite,sicher
-io.github.aerocyber.sitemarker,Sitemarker,App,@aerocyber@fosstodon.org,Webseite,sicher
-io.github.cxong.cdogs-sdl,C-Dogs SDL,App,@congusbongus@mastodon.gamedev.place,Webseite,prüfen
-io.github.denzilferreira.asteroid_shooter,Asteroid Shooter,App,@denzilferreira@techhub.social,Webseite,sicher
-io.github.divverent.aaaaxy,AAAAXY,App,@divVerent@misskey.de,Webseite,sicher
-io.github.dosbox-staging,DOSBox Staging,App,@DOSBox_Staging@corteximplant.com,Webseite,sicher
-io.github.ec_.Quake3e.OpenArena,OpenArena,App,@openarena@mastodon.gamedev.place,Webseite,sicher
-io.github.finefindus.Hieroglyphic,Hieroglyphic,App,@FineFindus@floss.social,Webseite,sicher
-io.github.fizzyizzy05.binary,Binary,App,@fizzyizzy05@tech.lgbt,Webseite,sicher
-io.github.revisto.drum-machine,Drum Machine,App,@revisto@mastodon.social,Webseite,sicher
-io.github.suchnsuch.Tangent,Tangent,App,@tangentnotes@indieapps.space,Webseite,sicher
-io.gitlab.jazztickets.choria,choria,App,@choria@fosstodon.org,Webseite,sicher
-io.gitlab.librewolf-community,LibreWolf,App,@librewolf@chaos.social,Webseite,sicher
-io.itch.itch,itch,App,@itchio@mastodon.gamedev.place,Webseite,sicher
-io.liri.Calculator,Liri Calculator,App,@liri@mastodon.cloud,Webseite,sicher
-io.liri.Text,Liri Text,App,@liri@mastodon.cloud,Webseite,sicher
-io.neovim.nvim,Neovim,App,@neovim@hachyderm.io,Webseite,sicher
-io.vikunja.Vikunja,Vikunja,App,@vikunja@social.linux.pizza,Webseite,sicher
-it.cuteworks.pacmanlogviewer,Pacman Log Viewer,App,@gcala@fosstodon.org,Webseite,prüfen
-it.fabiodistasio.AntaresSQL,Antares SQL,App,@AntaresSQL@fosstodon.org,Webseite,sicher
-md.obsidian.Obsidian,Obsidian,App,@obsidian@mas.to,Webseite,sicher
-me.nathandyer.Kepublicity,Kepublicity,App,@nathandyer@hachyderm.io,Webseite,sicher
-me.njean.shootingpactris,Shooting Pactris,App,@nicooo@framapiaf.org,Webseite,prüfen
-moe.karaokes.mugen,Karaoke Mugen,App,@KaraokeMugen@shelter.moe,Webseite,sicher
-ms.air.Air,Air,App,@airmessenger@mastodon.social,Webseite,sicher
-net.carrotindustries.usbkvm,USBKVM,App,@azonenberg@ioc.exchange,Webseite,prüfen
-net.carrotindustries.usbkvm,USBKVM,App,@foone@digipres.club,Webseite,prüfen
-net.carrotindustries.usbkvm,USBKVM,App,@karotte@chaos.social,Webseite,prüfen
-net.cozic.joplin_desktop,Joplin,App,@joplinapp@mastodon.social,Webseite,sicher
-net.dengine.Doomsday,Doomsday Engine,App,@doomsday@skyjake.fi,Webseite,sicher
-net.dengine.Doomsday,Doomsday Engine,App,@jk@skyjake.fi,Webseite,prüfen
-net.drawpile.drawpile,Drawpile,App,@drawpile@floss.social,Webseite,sicher
-net.freerct.FreeRCT,FreeRCT,App,@FreeRCT@floss.social,Webseite,sicher
-net.huitsi.ParallelOverhead,Parallel Overhead,App,@Huitsi@mastodon.gamedev.place,Webseite,sicher
-net.huitsi.PhantomOverload,Phantom Overload,App,@Huitsi@mastodon.gamedev.place,Webseite,sicher
-net.jami.Jami,Jami,App,@Jami@mstdn.io,Webseite,sicher
-net.lutris.Lutris,Lutris,App,@lutris@fosstodon.org,Webseite,sicher
-net.mediaarea.AVIMetaEdit,AVI MetaEdit,App,@MediaArea@mastodon.social,Webseite,sicher
-net.mediaarea.BWFMetaEdit,BWF MetaEdit,App,@MediaArea@mastodon.social,Webseite,sicher
-net.mediaarea.DVAnalyzer,DV Analyzer,App,@MediaArea@mastodon.social,Webseite,sicher
-net.mediaarea.MOVMetaEdit,MOV MetaEdit,App,@MediaArea@mastodon.social,Webseite,sicher
-net.mediaarea.MediaConch,MediaConch,App,@MediaArea@mastodon.social,Webseite,sicher
-net.mediaarea.MediaInfo,MediaInfo,App,@MediaArea@mastodon.social,Webseite,sicher
-net.mediaarea.QCTools,QCTools,App,@MediaArea@mastodon.social,Webseite,sicher
-net.mullvad.MullvadBrowser,Mullvad Browser,App,@mullvadnet@mastodon.online,Webseite,sicher
-net.nmlgc.rec98.sh01,Shuusou Gyoku (Engine),App,@rec98@activitypub.nmlgc.net,Webseite,sicher
-net.openra.OpenRA,OpenRA,App,@openra@mastodon.social,Webseite,sicher
-net.pixieditor.PixiEditor,PixiEditor,App,@pixieditor@mastodon.social,Webseite,sicher
-net.ptilouk.littlebrats,Little Brats!,App,@grisebouille@mastodon.art,Webseite,prüfen
-net.ptilouk.littlebrats,Little Brats!,App,@ptiloukstudios@mstdn.games,Webseite,sicher
-net.ptilouk.nokta,Nokta,App,@grisebouille@mastodon.art,Webseite,prüfen
-net.ptilouk.superfluous,Superfluous Returnz,App,@grisebouille@mastodon.art,Webseite,prüfen
-net.ptilouk.superfluous,Superfluous Returnz,App,@ptiloukstudios@mstdn.games,Webseite,sicher
-net.tidycustoms.Publii,Publii,App,@publii@mastodon.social,Webseite,sicher
-net.waterfox.waterfox,Waterfox,App,@Waterfox@mastodon.social,Webseite,sicher
-net.wz2100.wz2100,Warzone 2100,App,@warzone2100@mastodon.social,Webseite,sicher
-network.loki.Session,Session Desktop,App,@session@mastodon.social,Webseite,sicher
-nl.emphisia.icon,Iconic,App,@youpie@social.emphisia.nl,Webseite,prüfen
-no.bragefuglseth.Keypunch,Keypunch,App,@bragefuglseth@sunny.garden,Webseite,sicher
-no.mifi.losslesscut,LosslessCut,App,@losslesscut@mastodon.social,Webseite,sicher
-org.DolphinEmu.dolphin-emu,Dolphin Emulator,App,@dolphin@social.dolphin-emu.org,Webseite,sicher
-org._99managers.futsal-edition,99Managers Futsal,App,@99managers@mastodon.social,Webseite,sicher
-org.ardour.Ardour,Ardour,App,@ardour@fosstodon.org,Webseite,sicher
-org.astermail.Mail,Aster Mail,App,@ALT43@mastodon.social,Webseite,prüfen
-org.astermail.Mail,Aster Mail,App,@carloshr@lile.cl,Webseite,prüfen
-org.astermail.Mail,Aster Mail,App,@hipsauerkraut@social.vivaldi.net,Webseite,prüfen
-org.bleachbit.BleachBit,BleachBit,App,@bleachbit@mastodon.social,Webseite,sicher
-org.bunkus.mkvtoolnix-gui,MKVToolNix,App,@mosu@hachyderm.io,Webseite,prüfen
-org.cataclysmdda.CataclysmDDA,Cataclysm: Dark Days Ahead,App,@itsmaya@social.treehouse.systems,Webseite,prüfen
-org.cataclysmdda.CataclysmDDA,Cataclysm: Dark Days Ahead,App,@kevingranade@mastodon.gamedev.place,Webseite,prüfen
-org.cockpit_project.CockpitClient,Cockpit Client,App,@Cockpit@fosstodon.org,Webseite,sicher
-org.cryptomator.Cryptomator,Cryptomator,App,@cryptomator@mastodon.online,Webseite,sicher
-org.eclipse.Java,Eclipse IDE for Java Developers,App,@EclipseIDE@mastodon.social,Webseite,sicher
-org.freecad.FreeCAD,FreeCAD,App,@freecad@social.freecad.org,Webseite,sicher
-org.freeciv.gtk322,Freeciv gtk+-3.22 client,App,@freeciv@fosstodon.org,Webseite,sicher
-org.freeciv.gtk4,Freeciv gtk4 client,App,@freeciv@fosstodon.org,Webseite,sicher
-org.freeciv.qt,Freeciv Qt client,App,@freeciv@fosstodon.org,Webseite,sicher
-org.freeciv.sdl2,Freeciv SDL2 client,App,@freeciv@fosstodon.org,Webseite,sicher
-org.freedesktop.GstDebugViewer,GStreamer Debug Viewer,App,@GStreamer@floss.social,Webseite,sicher
-org.gaphor.Gaphor,Gaphor,App,@gaphor@fosstodon.org,Webseite,sicher
-org.geany.Geany,Geany,App,@GeanyIDE@social.milchreislieferei.de,Webseite,sicher
-org.gephi.Gephi,Gephi,App,@Gephi@vis.social,Webseite,sicher
-org.gimp.GIMP,GNU Image Manipulation Program,App,@GIMP@floss.social,Webseite,sicher
-org.gnuhealth.mygnuhealth,MyGNUHealth,App,@gnuhealth@mastodon.social,Webseite,sicher
-org.godotengine.Godot,Godot Engine,App,@godotengine@mastodon.gamedev.place,Webseite,sicher
-org.godotengine.Godot3,Godot 3,App,@godotengine@mastodon.gamedev.place,Webseite,sicher
-org.godotengine.Godot3Sharp,Godot 3 (C#/.NET),App,@godotengine@mastodon.gamedev.place,Webseite,sicher
-org.godotengine.GodotSharp,Godot Engine (C#/.NET),App,@godotengine@mastodon.gamedev.place,Webseite,sicher
-org.hdfgroup.HDFCompass,HDFCompass,App,@hdf5@fosstodon.org,Webseite,prüfen
-org.hikounomizu.HikouNoMizu,Hikou no mizu,App,@hikounomizu@floss.social,Webseite,sicher
-org.indii.mendingwall,Mending Wall,App,@lawmurray@fosstodon.org,Webseite,prüfen
-org.ioquake3.ioquake3,ioquake3,App,@ioquake3@mastodon.social,Webseite,sicher
-org.jabref.jabref,JabRef,App,@jabref@foojay.social,Webseite,sicher
-org.jaspstats.JASP,JASP,App,@JASPStats@fosstodon.org,Webseite,sicher
-org.kde.arianna,Arianna,App,@arianna@kde.social,Webseite,sicher
-org.kde.digikam,digiKam,App,@digikam@fosstodon.org,Webseite,sicher
-org.kde.glaxnimate,Glaxnimate,App,@glax@floss.social,Webseite,sicher
-org.kde.labplot,LabPlot,App,@LabPlot@floss.social,Webseite,sicher
-org.kde.merkuro,Merkuro,App,@merkuro@kde.social,Webseite,sicher
-org.kde.neochat,NeoChat,App,@neochat@kde.social,Webseite,sicher
-org.kde.tokodon,Tokodon,App,@tokodon@kde.social,Webseite,sicher
-org.keepassxc.KeePassXC,KeePassXC,App,@keepassxc@fosstodon.org,Webseite,sicher
-org.keyoxide.Keyoxide,Keyoxide,App,@keyoxide@fosstodon.org,Webseite,sicher
-org.kicad.KiCad,KiCad,App,@kicad@fosstodon.org,Webseite,sicher
-org.kiwix,Kiwix,App,@kiwix@mastodon.social,Webseite,sicher
-org.libreoffice.LibreOffice,LibreOffice,App,@libreoffice@fosstodon.org,Webseite,sicher
-org.librepcb.LibrePCB,LibrePCB,App,@librepcb@fosstodon.org,Webseite,sicher
-org.localsend.localsend_app,LocalSend,App,@localsend@mastodon.social,Webseite,sicher
-org.manasource.Mana,The Mana Client,App,@mana@mastodon.gamedev.place,Webseite,sicher
-org.mapeditor.Tiled,Tiled,App,@tiled@floss.social,Webseite,sicher
-org.meshtastic.MeshtasticDesktop,Meshtastic Desktop,App,@meshtastic@mastodon.social,Webseite,sicher
-org.meshtastic.meshtasticd,Meshtastic,App,@meshtastic@mastodon.social,Webseite,sicher
-org.mixxx.Mixxx,Mixxx DJ Software,App,@mixxx@floss.social,Webseite,sicher
-org.mozilla.firefox,Firefox,App,@FirefoxOfficial@mastodon.social,Webseite,sicher
-org.mozilla.thunderbird,Thunderbird,App,@thunderbird@mastodon.online,Webseite,sicher
-org.mozilla.thunderbird_esr,Thunderbird ESR,App,@thunderbird@mastodon.online,Webseite,sicher
-org.mozilla.vpn,Mozilla VPN,App,@mozilla@mastodon.social,Webseite,sicher
-org.naev.Naev,Naev,App,@naev@mastodon.gamedev.place,Webseite,sicher
-org.onionshare.OnionShare,OnionShare,App,@lockdownsystems@infosec.exchange,Webseite,prüfen
-org.onlyoffice.desktopeditors,ONLYOFFICE Desktop Editors,App,@ONLYOFFICE@fosstodon.org,Webseite,sicher
-org.openandroidinstaller.OpenAndroidInstaller,OpenAndroidInstaller,App,@openandroidinstaller@fosstodon.org,Webseite,sicher
-org.openchemistry.Avogadro2,Avogadro,App,@avogadrochem@fosstodon.org,Webseite,sicher
-org.openmw.OpenMW,OpenMW,App,@openmw@mastodon.gamedev.place,Webseite,sicher
-org.openrgb.OpenRGB,OpenRGB,App,@OpenRGB@floss.social,Webseite,sicher
-org.openscad.OpenSCAD,OpenSCAD,App,@OpenSCAD@floss.social,Webseite,sicher
-org.prismlauncher.PrismLauncher,Prism Launcher,App,@PrismLauncher@floss.social,Webseite,sicher
-org.processing.processingide,Processing IDE,App,@processing@mastodon.social,Webseite,sicher
-org.pydpainter.PyDPainter,PyDPainter,App,@PyDPainter@mastodon.social,Webseite,sicher
-org.qgis.qgis,QGIS Desktop,App,@qgis@fosstodon.org,Webseite,sicher
-org.qgis.qgis,QGIS Desktop,App,@qgis@fosstodon.org,Webseite,sicher
-org.qownnotes.QOwnNotes,QOwnNotes,App,@patrizio@social.qownnotes.org,Webseite,prüfen
-org.qownnotes.QOwnNotes,QOwnNotes,App,@qownnotes@social.qownnotes.org,Webseite,sicher
-org.racket_lang.Racket,Racket,App,@racketlang@functional.cafe,Webseite,sicher
-org.radare.iaito,Iaito,App,@radareorg@infosec.exchange,Webseite,sicher
-org.scummvm.ScummVM,ScummVM,App,@scummvm@manitu.social,Webseite,sicher
-org.selfprivacy.selfprivacy,SelfPrivacy,App,@selfprivacy@fedi.selfprivacy.org,Webseite,sicher
-org.signal.Signal,Signal Desktop,App,@signalapp@mastodon.world,Webseite,sicher
-org.simondalvai.ball2box,Ball2Box,App,@dulvui@mastodon.social,Webseite,prüfen
-org.simondalvai.pocket-broomball,Pocket Broomball,App,@dulvui@mastodon.social,Webseite,prüfen
-org.siril.Siril,Siril,App,@Siril_Official@mastodon.social,Webseite,sicher
-org.solarus_games.solarus.Launcher,Solarus Launcher,App,@solarus@mastodon.gamedev.place,Webseite,sicher
-org.srb2.SRB2,Sonic Robo Blast 2,App,@SonicTeamJr@social.do.srb2.org,Webseite,prüfen
-org.supertuxproject.SuperTux,SuperTux,App,@supertux@floss.social,Webseite,sicher
-org.tenacityaudio.Tenacity,Tenacity,App,@tenacity@floss.social,Webseite,sicher
-org.thentrythis.Samplebrain,Samplebrain,App,@thentrythis@social.thentrythis.org,Webseite,sicher
-org.tropy.Tropy,Tropy,App,@tropy@fosstodon.org,Webseite,sicher
-org.tryton.Tryton-70,Tryton 7.0,App,@tryton@fosstodon.org,Webseite,sicher
-org.tryton.Tryton-80,Tryton 8.0,App,@tryton@fosstodon.org,Webseite,sicher
-org.tryton.Tryton-82,Tryton 8.2,App,@tryton@fosstodon.org,Webseite,sicher
-org.unifiedpush.Troubleshooter,UnifiedPush Troubleshooter,App,@unifiedpush@fosstodon.org,Webseite,sicher
-org.videolan.VLC,VLC,App,@videolan@floss.social,Webseite,sicher
-org.wesnoth.Wesnoth,Battle for Wesnoth,App,@wesnoth@fosstodon.org,Webseite,sicher
-org.wezfurlong.wezterm,WezTerm,App,@wez@fosstodon.org,Webseite,sicher
-org.wezfurlong.wezterm,WezTerm,App,@wez@social.treehouse.systems,Webseite,sicher
-org.wireshark.Wireshark,Wireshark,App,@wireshark@ioc.exchange,Webseite,sicher
-org.xfce.mousepad,Mousepad,App,@xfce@floss.social,Webseite,sicher
-org.zotero.Zotero,Zotero,App,@zotero@fosstodon.org,Webseite,sicher
-org.zulip.Zulip,Zulip,App,@zulip@fosstodon.org,Webseite,sicher
-page.codeberg.JakobDev.jdAppStreamEdit,jdAppStreamEdit,App,@JakobDev@social.anoxinon.de,Webseite,sicher
-page.codeberg.JakobDev.jdDBusDebugger,jdDBusDebugger,App,@JakobDev@social.anoxinon.de,Webseite,sicher
-page.codeberg.JakobDev.jdDesktopEntryEdit,jdDesktopEntryEdit,App,@JakobDev@social.anoxinon.de,Webseite,sicher
-page.codeberg.JakobDev.jdFlatpakSnapshot,jdFlatpakSnapshot,App,@JakobDev@social.anoxinon.de,Webseite,sicher
-page.codeberg.JakobDev.jdMacroPlayer,jdMacroPlayer,App,@JakobDev@social.anoxinon.de,Webseite,sicher
-page.codeberg.JakobDev.jdMinecraftLauncher,jdMinecraftLauncher,App,@JakobDev@social.anoxinon.de,Webseite,sicher
-page.codeberg.JakobDev.jdNBTExplorer,jdNBTExplorer,App,@JakobDev@social.anoxinon.de,Webseite,sicher
-page.codeberg.JakobDev.jdPermissionStoreEdit,jdPermissionStoreEdit,App,@JakobDev@social.anoxinon.de,Webseite,sicher
-page.codeberg.JakobDev.jdPixelUpscaler,jdPixelUpscaler,App,@JakobDev@social.anoxinon.de,Webseite,sicher
-page.codeberg.JakobDev.jdProcessFileWatcher,jdProcessFileWatcher,App,@JakobDev@social.anoxinon.de,Webseite,sicher
-page.codeberg.JakobDev.jdReplace,jdReplace,App,@JakobDev@social.anoxinon.de,Webseite,sicher
-page.codeberg.JakobDev.jdSimpleAutostart,jdSimpleAutostart,App,@JakobDev@social.anoxinon.de,Webseite,sicher
-page.codeberg.JakobDev.jdSystemMonitor,jdSystemMonitor,App,@JakobDev@social.anoxinon.de,Webseite,sicher
-page.codeberg.dnkl.foot,foot,App,@dnkl@social.treehouse.systems,Webseite,sicher
-page.codeberg.lk108.deltatouch,DeltaTouch,App,@deltatouch@social.tchncs.de,Webseite,sicher
-page.codeberg.outfly.outfly,Outfly,App,@outfly@mastodon.social,Webseite,sicher
-place.derpy.ketchup,Ketchup,App,@CeruleanDerpo@wetdry.world,Webseite,prüfen
-re.fossplant.songrec,SongRec,App,@fossplant@pouet.chapril.org,Webseite,sicher
-re.rizin.cutter,Cutter,App,@rizin@fosstodon.org,Webseite,sicher
-re.sonny.Commit,Commit,App,@bugaevc@floss.social,Webseite,prüfen
-re.sonny.Workbench,Workbench,App,@TheEvilSkeleton@fosstodon.org,Webseite,prüfen
-re.sonny.Workbench,Workbench,App,@agavi@floss.social,Webseite,prüfen
-re.sonny.Workbench,Workbench,App,@waimus@mastodon.online,Webseite,prüfen
-ro.hume.cosmin.ShoppingList,Shopping List,App,@cos@mstdn.ro,Webseite,sicher
-ro.hume.cosmin.ShoppingList,Shopping List,App,@cosmin@social.linux.pizza,Webseite,sicher
-rs.ruffle.Ruffle,Ruffle,App,@ruffle@mastodon.gamedev.place,Webseite,sicher
-se.manyver.Manyverse,Manyverse Desktop,App,@manyver_se@fosstodon.org,Webseite,sicher
-se.trixon.Mapollage,Mapollage,App,@trixon@fosstodon.org,Webseite,sicher
-sh.tat.bpmdetect,BPM Detect,App,@Tatsh@hostux.social,Webseite,prüfen
-space.gaiasky.GaiaSky,Gaia Sky,App,@jumpinglangur@mastodon.social,Webseite,prüfen
-tv.kodi.Kodi,Kodi,App,@Kodi@mastodon.cloud,Webseite,sicher
+ca.vlacroix.Tally,Tally,Entwickler,@vtrlx@mastodon.social,Webseite,prüfen
+com.agatanawrot.karambola,Karambola,Entwickler,@holypangolin@mastodon.social,Webseite,prüfen
+com.blitterstudio.amiberry,Amiberry,Entwickler,@midwan@mastodon.social,Webseite,prüfen
+com.danklinux.dankcalendar,Dux Calendar,Entwickler,@DuxLabs@mastodon.social,Webseite,prüfen
+com.github.dahenson.agenda,Agenda,Entwickler,@brainofdane@hachyderm.io,Webseite,prüfen
+com.inklestudios.Inky,Inky,Entwickler,@joethephish@mastodon.gamedev.place,Webseite,prüfen
+com.inklestudios.Inky,Inky,Entwickler,@joningold@mastodon.gamedev.place,Webseite,prüfen
+com.inventwithpython.flippy,Flippy,Entwickler,@AlSweigart@mastodon.social,Webseite,prüfen
+com.jetbrains.PyCharm-Community,PyCharm OSS,Entwickler,@mkennedy@fosstodon.org,Webseite,prüfen
+com.jetbrains.PyCharm-Professional,PyCharm,Entwickler,@mkennedy@fosstodon.org,Webseite,prüfen
+com.nonpolynomial.intiface_central,Intiface Central,Entwickler,@buttplugio@buttplug.zone,Webseite,prüfen
+com.pojtinger.felicitas.Sessions,Sessions,Entwickler,@pojntfx@mastodon.social,Webseite,prüfen
+com.poppingmoon.aria,Aria for Misskey,Entwickler,@sevenc_nanashi@voskey.icalo.net,Webseite,prüfen
+com.sciactive.QuickDAV,QuickDAV,Entwickler,@hperrin@port87.social,Webseite,prüfen
+com.snekstudio.Snekstudio,Snek Studio,Entwickler,@ExpiredPopsicle@vt.social,Webseite,prüfen
+com.syntevo.SmartSynchronize,SmartSynchronize,Entwickler,@smartgit@techhub.social,Webseite,prüfen
+com.vivaldi.Vivaldi,Vivaldi,Entwickler,@jon@social.vivaldi.net,Webseite,prüfen
+com.vivaldi.Vivaldi,Vivaldi,Entwickler,@mttaggart@infosec.exchange,Webseite,prüfen
+de.schmidhuberj.DieBahn,Railway,Entwickler,@schmiddionmobile@fosstodon.org,Webseite,prüfen
+de.schmidhuberj.Flare,Flare,Entwickler,@schmiddionmobile@fosstodon.org,Webseite,prüfen
+de.schmidhuberj.tubefeeder,Pipeline,Entwickler,@schmiddionmobile@fosstodon.org,Webseite,prüfen
+eu.grimripper.grimripper,Grim Ripper,Entwickler,@tanuva@chaos.social,Webseite,prüfen
+fi.skyjake.Lagrange,Lagrange,Entwickler,@jk@skyjake.fi,Webseite,prüfen
+fm.reaper.Reaper,Reaper,Entwickler,@justin@cockos.net,Webseite,prüfen
+fm.reaper.Reaper,Reaper,Entwickler,@schwa@cockos.net,Webseite,prüfen
+fm.reaper.Reaper,Reaper,Entwickler,@schwa@hachyderm.io,Webseite,prüfen
+im.fluffychat.Fluffychat,FluffyChat Matrix Messenger,Entwickler,@krille@troet.cafe,Webseite,prüfen
+io.github.cxong.cdogs-sdl,C-Dogs SDL,Entwickler,@congusbongus@mastodon.gamedev.place,Webseite,prüfen
+it.cuteworks.pacmanlogviewer,Pacman Log Viewer,Entwickler,@gcala@fosstodon.org,Webseite,prüfen
+me.njean.shootingpactris,Shooting Pactris,Entwickler,@nicooo@framapiaf.org,Webseite,prüfen
+net.dengine.Doomsday,Doomsday Engine,Entwickler,@jk@skyjake.fi,Webseite,prüfen
+net.ptilouk.littlebrats,Little Brats!,Entwickler,@grisebouille@mastodon.art,Webseite,prüfen
+net.ptilouk.nokta,Nokta,Entwickler,@grisebouille@mastodon.art,Webseite,prüfen
+net.ptilouk.superfluous,Superfluous Returnz,Entwickler,@grisebouille@mastodon.art,Webseite,prüfen
+nl.emphisia.icon,Iconic,Entwickler,@youpie@social.emphisia.nl,Webseite,prüfen
+org.astermail.Mail,Aster Mail,Entwickler,@ALT43@mastodon.social,Webseite,prüfen
+org.astermail.Mail,Aster Mail,Entwickler,@carloshr@lile.cl,Webseite,prüfen
+org.astermail.Mail,Aster Mail,Entwickler,@hipsauerkraut@social.vivaldi.net,Webseite,prüfen
+org.bunkus.mkvtoolnix-gui,MKVToolNix,Entwickler,@mosu@hachyderm.io,Webseite,prüfen
+org.cataclysmdda.CataclysmDDA,Cataclysm: Dark Days Ahead,Entwickler,@itsmaya@social.treehouse.systems,Webseite,prüfen
+org.cataclysmdda.CataclysmDDA,Cataclysm: Dark Days Ahead,Entwickler,@kevingranade@mastodon.gamedev.place,Webseite,prüfen
+org.hdfgroup.HDFCompass,HDFCompass,Entwickler,@hdf5@fosstodon.org,Webseite,prüfen
+org.indii.mendingwall,Mending Wall,Entwickler,@lawmurray@fosstodon.org,Webseite,prüfen
+org.onionshare.OnionShare,OnionShare,Entwickler,@lockdownsystems@infosec.exchange,Webseite,prüfen
+org.qownnotes.QOwnNotes,QOwnNotes,Entwickler,@patrizio@social.qownnotes.org,Webseite,prüfen
+org.simondalvai.ball2box,Ball2Box,Entwickler,@dulvui@mastodon.social,Webseite,prüfen
+org.simondalvai.pocket-broomball,Pocket Broomball,Entwickler,@dulvui@mastodon.social,Webseite,prüfen
+org.srb2.SRB2,Sonic Robo Blast 2,Entwickler,@SonicTeamJr@social.do.srb2.org,Webseite,prüfen
+place.derpy.ketchup,Ketchup,Entwickler,@CeruleanDerpo@wetdry.world,Webseite,prüfen
+re.sonny.Commit,Commit,Entwickler,@bugaevc@floss.social,Webseite,prüfen
+re.sonny.Workbench,Workbench,Entwickler,@TheEvilSkeleton@fosstodon.org,Webseite,prüfen
+re.sonny.Workbench,Workbench,Entwickler,@agavi@floss.social,Webseite,prüfen
+re.sonny.Workbench,Workbench,Entwickler,@waimus@mastodon.online,Webseite,prüfen
+sh.tat.bpmdetect,BPM Detect,Entwickler,@Tatsh@hostux.social,Webseite,prüfen
+space.gaiasky.GaiaSky,Gaia Sky,Entwickler,@jumpinglangur@mastodon.social,Webseite,prüfen

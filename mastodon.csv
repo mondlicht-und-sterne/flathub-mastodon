@@ -20,3 +20,240 @@ net.krafting.HexColordle,Hex Colordle,Entwickler,@hbons@mastodon.social
 net.pcsx2.PCSX2,PCSX2,App,@PCSX2@mastodon.social
 org.kde.kdenlive,Kdenlive,App,@kdenlive@floss.social
 org.kde.krita,Krita,App,@Krita@mastodon.art
+app.comaps.comaps,CoMaps,App,@CoMaps@floss.social
+app.fluxer.Fluxer,Fluxer,App,@fluxer@social.fluxer.com
+app.organicmaps,Organic Maps,App,@organicmaps@fosstodon.org
+ca.vtrlx.Parchment,Parchment,Entwickler,@vtrlx@mastodon.social
+ch.dragondreams.deigde,Dragengine IGDE,Entwickler,@DragonDreams@mastodon.gamedev.place
+ch.dragondreams.delauncher,Dragengine Launcher,Entwickler,@DragonDreams@mastodon.gamedev.place
+chat.simplex.simplex,SimpleX Chat,App,@simplex@mastodon.social
+codes.merritt.adventurelist,Adventure List,Entwickler,@merritt@mastodon.social
+com.binarynonsense.acbr,ACBR,Entwickler,@binarynonsense@mastodon.social
+com.bitwarden,Bitwarden Password Manager,App,@bitwarden@fosstodon.org
+com.blunix.currency_converter,Currency Converter,Entwickler,@blunixgmbh@mastodon.social
+com.boxy_svg.BoxySVG,Boxy SVG,App,@boxysvg@mastodon.social
+com.brave.Browser,Brave,App,@brave@mastodon.social
+com.cassidyjames.clairvoyant,Clairvoyant,Entwickler,@cassidy@mastodon.blaede.family
+com.cassidyjames.dippi,Dippi,Entwickler,@cassidy@mastodon.blaede.family
+com.cassidyjames.plausible,Tally for Plausible,Entwickler,@cassidy@mastodon.blaede.family
+com.collaboraoffice.Office,Collabora Office,App,@CollaboraOffice@mastodon.social
+com.fastmail.Fastmail,Fastmail,App,@fastmail@mastodon.social
+com.github.finefindus.eyedropper,Eyedropper,Entwickler,@FineFindus@floss.social
+com.heroicgameslauncher.hgl,Heroic,App,@heroiclauncher@mastodon.social
+com.holypangolin.Animatch,Animatch,Entwickler,@holypangolin@mastodon.social
+com.invoiceninja.InvoiceNinja,Invoice Ninja,App,@invoiceninja@mastodon.social
+com.irealpro.irealpro,iReal Pro,App,@iRealPro@mastodon.social
+com.kristianduske.TrenchBroom,TrenchBroom,App,@trenchbroom@mastodon.gamedev.place
+com.locomalito.abbayedesmorts,L'Abbaye des morts,Entwickler,@locomalito@mastodon.gamedev.place
+com.markwyner.ratio,Ratio,Entwickler,@markwyner@mas.to
+com.mikrotik.WinBox,WinBox,Entwickler,@mikrotik@mikrotik.social
+com.modrinth.ModrinthApp,Modrinth App,App,@modrinth@mastodon.social
+com.nextcloud.desktopclient.nextcloud,Nextcloud Desktop Client,App,@nextcloud@mastodon.xyz
+com.notesnook.Notesnook,Notesnook,App,@notesnook@fosstodon.org
+com.nuclearplayer.Nuclear,Nuclear,App,@nuclearplayer@fosstodon.org
+com.obsproject.Studio,OBS Studio,Entwickler,@OBSProject@mastodon.social
+com.onepassword.OnePassword,1Password,App,@1password@1password.social
+com.orama_interactive.Pixelorama,Pixelorama,App,@Pixelorama@mastodon.art
+com.play0ad.zeroad,0 A.D.,App,@play0ad@mastodon.social
+com.poppingmoon.aria,Aria for Misskey,Entwickler,@aria_app@misskey.io
+com.rafaelmardojai.Blanket,Blanket,Entwickler,@rafaelmardojai@social.odka.org
+com.rafaelmardojai.SharePreview,Share Preview,Entwickler,@rafaelmardojai@social.odka.org
+com.rafaelmardojai.WebfontKitGenerator,Webfont Bundler,Entwickler,@rafaelmardojai@social.odka.org
+com.revolutionarygamesstudio.ThriveLauncher,Thrive,App,@Thrive_Game@mastodon.social
+com.shatteredpixel.shatteredpixeldungeon,Shattered Pixel Dungeon,App,@ShatteredPixel@mastodon.gamedev.place
+com.simutrans.Simutrans,Simutrans,App,@simutrans@fosstodon.org
+com.spacestation14.Launcher,Space Station 14,App,@spacestation14@mastodon.gamedev.place
+com.steamgriddb.SGDBoop,SGDBoop,Entwickler,@SteamGridDB@mastodon.gamedev.place
+com.super_productivity.SuperProductivity,Super Productivity,App,@superproductivity@mastodon.social
+com.syntevo.SmartGit,SmartGit,App,@smartgit@techhub.social
+com.syntevo.SmartSynchronize,SmartSynchronize,Entwickler,@syntevo@techhub.social
+com.tutanota.Tutanota,Tuta (Experimental),Entwickler,@Tutanota@mastodon.social
+com.usebottles.bottles,Bottles,App,@usebottles.rss@mastodon.online
+com.usebottles.bottles,Bottles,App,@usebottles@mastodon.online
+com.vivaldi.Vivaldi,Vivaldi,App,@Vivaldi@social.vivaldi.net
+com.zandronum.Zandronum,Zandronum,App,@zandronum@mastodon.gamedev.place
+de.mediathekview.MediathekView,MediathekView,App,@mediathekview@chirpi.de
+de.nagstamon.nagstamon,Nagstamon,App,@nagstamon@fosstodon.org
+de.z_ray.OptimusUI,OptimusUI,Entwickler,@ZRayEntertainment@mastodon.social
+dev.appoutlet.DisCorkie,DisCorkie,Entwickler,@AppOutlet@mastodon.social
+dev.bragefuglseth.Fretboard,Fretboard,Entwickler,@bragefuglseth@sunny.garden
+dev.geopjr.Tuba,Tuba,App,@Tuba@floss.social
+dev.linwood.butterfly,Linwood Butterfly,App,@Linwood@floss.social
+dev.pulsar_edit.Pulsar,Pulsar,App,@pulsaredit@fosstodon.org
+dev.slimevr.SlimeVR,SlimeVR,App,@SlimeVR@mastodon.social
+es.danirod.Cartero,Cartero,App,@cartero@floss.social
+eu.ad5001.LogarithmPlotter,LogarithmPlotter,Entwickler,@Ad5001@fosstodon.org
+eu.binjr.binjr,binjr,App,@binjr@social.binjr.eu
+eu.opencloud.desktop.opencloud,OpenCloud Desktop,App,@OpenCloud@social.opencloud.eu
+fi.skyjake.Lagrange,Lagrange,App,@lagrange@skyjake.fi
+fm.cancel.Ripcord,Ripcord,Entwickler,@cancel@merveilles.town
+fm.reaper.Reaper,Reaper,App,@reaper@cockos.net
+fr.sgued.bodev,Bodev,Entwickler,@sgued@pouet.chapril.org
+fr.sgued.ten_forward,Ten Forward,Entwickler,@sgued@pouet.chapril.org
+games.zetsubou.AnAdventurersGallantry,An Adventurer's Gallantry,Entwickler,@zetsubougames@social.librem.one
+games.zetsubou.HumanityMustPerish,Humanity Must Perish,Entwickler,@zetsubougames@social.librem.one
+games.zetsubou.MaxMassacre,Max Massacre,Entwickler,@zetsubougames@social.librem.one
+games.zetsubou.SablesGrimoireDemo,Sable's Grimoire (Demo),Entwickler,@zetsubougames@social.librem.one
+games.zetsubou.WanderNoMore,Wander No More,Entwickler,@zetsubougames@social.librem.one
+graphics.friction.Friction,Friction,App,@friction@floss.social
+im.dino.Dino,Dino,App,@dino@fosstodon.org
+im.kaidan.kaidan,Kaidan,App,@kaidan@fosstodon.org
+im.pidgin.Pidgin,Pidgin,App,@pidgin@fosstodon.org
+in.cinny.Cinny,Cinny,App,@cinnyapp@fosstodon.org
+io.defn.Franz,Franz,App,@franz_app@hachyderm.io
+io.ente.auth,Ente Auth,App,@ente@fosstodon.org
+io.ente.photos,Ente Photos,App,@ente@fosstodon.org
+io.frama.tractor.carburetor,Carburetor,Entwickler,@tractor@defcon.social
+io.freetubeapp.FreeTube,FreeTube,App,@FreeTube@fosstodon.org
+io.github.aerocyber.sitemarker,Sitemarker,Entwickler,@aerocyber@fosstodon.org
+io.github.denzilferreira.asteroid_shooter,Asteroid Shooter,Entwickler,@denzilferreira@techhub.social
+io.github.divverent.aaaaxy,AAAAXY,Entwickler,@divVerent@misskey.de
+io.github.dosbox-staging,DOSBox Staging,App,@DOSBox_Staging@corteximplant.com
+io.github.ec_.Quake3e.OpenArena,OpenArena,App,@openarena@mastodon.gamedev.place
+io.github.finefindus.Hieroglyphic,Hieroglyphic,Entwickler,@FineFindus@floss.social
+io.github.fizzyizzy05.binary,Binary,Entwickler,@fizzyizzy05@tech.lgbt
+io.github.revisto.drum-machine,Drum Machine,Entwickler,@revisto@mastodon.social
+io.github.suchnsuch.Tangent,Tangent,App,@tangentnotes@indieapps.space
+io.gitlab.jazztickets.choria,choria,App,@choria@fosstodon.org
+io.gitlab.librewolf-community,LibreWolf,App,@librewolf@chaos.social
+io.itch.itch,itch,App,@itchio@mastodon.gamedev.place
+io.liri.Calculator,Liri Calculator,App,@liri@mastodon.cloud
+io.liri.Text,Liri Text,App,@liri@mastodon.cloud
+io.neovim.nvim,Neovim,App,@neovim@hachyderm.io
+io.vikunja.Vikunja,Vikunja,App,@vikunja@social.linux.pizza
+it.fabiodistasio.AntaresSQL,Antares SQL,App,@AntaresSQL@fosstodon.org
+md.obsidian.Obsidian,Obsidian,App,@obsidian@mas.to
+me.nathandyer.Kepublicity,Kepublicity,Entwickler,@nathandyer@hachyderm.io
+moe.karaokes.mugen,Karaoke Mugen,App,@KaraokeMugen@shelter.moe
+ms.air.Air,Air,App,@airmessenger@mastodon.social
+net.cozic.joplin_desktop,Joplin,App,@joplinapp@mastodon.social
+net.dengine.Doomsday,Doomsday Engine,App,@doomsday@skyjake.fi
+net.drawpile.drawpile,Drawpile,App,@drawpile@floss.social
+net.freerct.FreeRCT,FreeRCT,App,@FreeRCT@floss.social
+net.huitsi.ParallelOverhead,Parallel Overhead,Entwickler,@Huitsi@mastodon.gamedev.place
+net.huitsi.PhantomOverload,Phantom Overload,Entwickler,@Huitsi@mastodon.gamedev.place
+net.jami.Jami,Jami,App,@Jami@mstdn.io
+net.lutris.Lutris,Lutris,App,@lutris@fosstodon.org
+net.mediaarea.AVIMetaEdit,AVI MetaEdit,Entwickler,@MediaArea@mastodon.social
+net.mediaarea.BWFMetaEdit,BWF MetaEdit,Entwickler,@MediaArea@mastodon.social
+net.mediaarea.DVAnalyzer,DV Analyzer,Entwickler,@MediaArea@mastodon.social
+net.mediaarea.MOVMetaEdit,MOV MetaEdit,Entwickler,@MediaArea@mastodon.social
+net.mediaarea.MediaConch,MediaConch,Entwickler,@MediaArea@mastodon.social
+net.mediaarea.MediaInfo,MediaInfo,Entwickler,@MediaArea@mastodon.social
+net.mediaarea.QCTools,QCTools,Entwickler,@MediaArea@mastodon.social
+net.mullvad.MullvadBrowser,Mullvad Browser,Entwickler,@mullvadnet@mastodon.online
+net.nmlgc.rec98.sh01,Shuusou Gyoku (Engine),Entwickler,@rec98@activitypub.nmlgc.net
+net.openra.OpenRA,OpenRA,App,@openra@mastodon.social
+net.pixieditor.PixiEditor,PixiEditor,App,@pixieditor@mastodon.social
+net.ptilouk.littlebrats,Little Brats!,Entwickler,@ptiloukstudios@mstdn.games
+net.ptilouk.superfluous,Superfluous Returnz,Entwickler,@ptiloukstudios@mstdn.games
+net.tidycustoms.Publii,Publii,App,@publii@mastodon.social
+net.waterfox.waterfox,Waterfox,App,@Waterfox@mastodon.social
+net.wz2100.wz2100,Warzone 2100,App,@warzone2100@mastodon.social
+network.loki.Session,Session Desktop,App,@session@mastodon.social
+no.bragefuglseth.Keypunch,Keypunch,Entwickler,@bragefuglseth@sunny.garden
+no.mifi.losslesscut,LosslessCut,App,@losslesscut@mastodon.social
+org._99managers.futsal-edition,99Managers Futsal,App,@99managers@mastodon.social
+org.ardour.Ardour,Ardour,App,@ardour@fosstodon.org
+org.bleachbit.BleachBit,BleachBit,App,@bleachbit@mastodon.social
+org.cockpit_project.CockpitClient,Cockpit Client,App,@Cockpit@fosstodon.org
+org.cryptomator.Cryptomator,Cryptomator,App,@cryptomator@mastodon.online
+org.eclipse.Java,Eclipse IDE for Java Developers,App,@EclipseIDE@mastodon.social
+org.freecad.FreeCAD,FreeCAD,App,@freecad@social.freecad.org
+org.freeciv.gtk322,Freeciv gtk+-3.22 client,App,@freeciv@fosstodon.org
+org.freeciv.gtk4,Freeciv gtk4 client,App,@freeciv@fosstodon.org
+org.freeciv.qt,Freeciv Qt client,App,@freeciv@fosstodon.org
+org.freeciv.sdl2,Freeciv SDL2 client,App,@freeciv@fosstodon.org
+org.freedesktop.GstDebugViewer,GStreamer Debug Viewer,App,@GStreamer@floss.social
+org.gaphor.Gaphor,Gaphor,App,@gaphor@fosstodon.org
+org.geany.Geany,Geany,App,@GeanyIDE@social.milchreislieferei.de
+org.gephi.Gephi,Gephi,App,@Gephi@vis.social
+org.gimp.GIMP,GNU Image Manipulation Program,Entwickler,@GIMP@floss.social
+org.gnuhealth.mygnuhealth,MyGNUHealth,App,@gnuhealth@mastodon.social
+org.godotengine.Godot,Godot Engine,App,@godotengine@mastodon.gamedev.place
+org.godotengine.Godot3,Godot 3,Entwickler,@godotengine@mastodon.gamedev.place
+org.godotengine.Godot3Sharp,Godot 3 (C#/.NET),Entwickler,@godotengine@mastodon.gamedev.place
+org.godotengine.GodotSharp,Godot Engine (C#/.NET),App,@godotengine@mastodon.gamedev.place
+org.ioquake3.ioquake3,ioquake3,App,@ioquake3@mastodon.social
+org.jabref.jabref,JabRef,App,@jabref@foojay.social
+org.kde.arianna,Arianna,App,@arianna@kde.social
+org.kde.digikam,digiKam,App,@digikam@fosstodon.org
+org.kde.glaxnimate,Glaxnimate,App,@glax@floss.social
+org.kde.labplot,LabPlot,App,@LabPlot@floss.social
+org.kde.merkuro,Merkuro,App,@merkuro@kde.social
+org.kde.neochat,NeoChat,App,@neochat@kde.social
+org.kde.tokodon,Tokodon,App,@tokodon@kde.social
+org.keepassxc.KeePassXC,KeePassXC,App,@keepassxc@fosstodon.org
+org.keyoxide.Keyoxide,Keyoxide,App,@keyoxide@fosstodon.org
+org.kicad.KiCad,KiCad,App,@kicad@fosstodon.org
+org.libreoffice.LibreOffice,LibreOffice,App,@libreoffice@fosstodon.org
+org.librepcb.LibrePCB,LibrePCB,App,@librepcb@fosstodon.org
+org.localsend.localsend_app,LocalSend,App,@localsend@mastodon.social
+org.manasource.Mana,The Mana Client,App,@mana@mastodon.gamedev.place
+org.mapeditor.Tiled,Tiled,App,@tiled@floss.social
+org.meshtastic.MeshtasticDesktop,Meshtastic Desktop,App,@meshtastic@mastodon.social
+org.meshtastic.meshtasticd,Meshtastic,App,@meshtastic@mastodon.social
+org.mixxx.Mixxx,Mixxx DJ Software,App,@mixxx@floss.social
+org.mozilla.firefox,Firefox,App,@FirefoxOfficial@mastodon.social
+org.mozilla.thunderbird,Thunderbird,App,@thunderbird@mastodon.online
+org.mozilla.thunderbird_esr,Thunderbird ESR,App,@thunderbird@mastodon.online
+org.mozilla.vpn,Mozilla VPN,App,@mozilla@mastodon.social
+org.naev.Naev,Naev,App,@naev@mastodon.gamedev.place
+org.onlyoffice.desktopeditors,ONLYOFFICE Desktop Editors,App,@ONLYOFFICE@fosstodon.org
+org.openandroidinstaller.OpenAndroidInstaller,OpenAndroidInstaller,App,@openandroidinstaller@fosstodon.org
+org.openchemistry.Avogadro2,Avogadro,App,@avogadrochem@fosstodon.org
+org.openmw.OpenMW,OpenMW,App,@openmw@mastodon.gamedev.place
+org.openrgb.OpenRGB,OpenRGB,App,@OpenRGB@floss.social
+org.openscad.OpenSCAD,OpenSCAD,App,@OpenSCAD@floss.social
+org.prismlauncher.PrismLauncher,Prism Launcher,App,@PrismLauncher@floss.social
+org.processing.processingide,Processing IDE,App,@processing@mastodon.social
+org.pydpainter.PyDPainter,PyDPainter,App,@PyDPainter@mastodon.social
+org.qgis.qgis,QGIS Desktop,App,@qgis@fosstodon.org
+org.qownnotes.QOwnNotes,QOwnNotes,App,@qownnotes@social.qownnotes.org
+org.racket_lang.Racket,Racket,App,@racketlang@functional.cafe
+org.radare.iaito,Iaito,Entwickler,@radareorg@infosec.exchange
+org.scummvm.ScummVM,ScummVM,App,@scummvm@manitu.social
+org.selfprivacy.selfprivacy,SelfPrivacy,App,@selfprivacy@fedi.selfprivacy.org
+org.signal.Signal,Signal Desktop,Entwickler,@signalapp@mastodon.world
+org.siril.Siril,Siril,App,@Siril_Official@mastodon.social
+org.solarus_games.solarus.Launcher,Solarus Launcher,App,@solarus@mastodon.gamedev.place
+org.supertuxproject.SuperTux,SuperTux,App,@supertux@floss.social
+org.tenacityaudio.Tenacity,Tenacity,App,@tenacity@floss.social
+org.thentrythis.Samplebrain,Samplebrain,Entwickler,@thentrythis@social.thentrythis.org
+org.tropy.Tropy,Tropy,App,@tropy@fosstodon.org
+org.tryton.Tryton-70,Tryton 7.0,App,@tryton@fosstodon.org
+org.tryton.Tryton-80,Tryton 8.0,App,@tryton@fosstodon.org
+org.tryton.Tryton-82,Tryton 8.2,App,@tryton@fosstodon.org
+org.unifiedpush.Troubleshooter,UnifiedPush Troubleshooter,App,@unifiedpush@fosstodon.org
+org.videolan.VLC,VLC,Entwickler,@videolan@floss.social
+org.wesnoth.Wesnoth,Battle for Wesnoth,App,@wesnoth@fosstodon.org
+org.wezfurlong.wezterm,WezTerm,App,@wez@fosstodon.org
+org.wezfurlong.wezterm,WezTerm,App,@wez@social.treehouse.systems
+org.wireshark.Wireshark,Wireshark,App,@wireshark@ioc.exchange
+org.xfce.mousepad,Mousepad,Entwickler,@xfce@floss.social
+org.zotero.Zotero,Zotero,App,@zotero@fosstodon.org
+org.zulip.Zulip,Zulip,App,@zulip@fosstodon.org
+page.codeberg.JakobDev.jdAppStreamEdit,jdAppStreamEdit,Entwickler,@JakobDev@social.anoxinon.de
+page.codeberg.JakobDev.jdDBusDebugger,jdDBusDebugger,Entwickler,@JakobDev@social.anoxinon.de
+page.codeberg.JakobDev.jdDesktopEntryEdit,jdDesktopEntryEdit,Entwickler,@JakobDev@social.anoxinon.de
+page.codeberg.JakobDev.jdFlatpakSnapshot,jdFlatpakSnapshot,Entwickler,@JakobDev@social.anoxinon.de
+page.codeberg.JakobDev.jdMacroPlayer,jdMacroPlayer,Entwickler,@JakobDev@social.anoxinon.de
+page.codeberg.JakobDev.jdMinecraftLauncher,jdMinecraftLauncher,Entwickler,@JakobDev@social.anoxinon.de
+page.codeberg.JakobDev.jdNBTExplorer,jdNBTExplorer,Entwickler,@JakobDev@social.anoxinon.de
+page.codeberg.JakobDev.jdPermissionStoreEdit,jdPermissionStoreEdit,Entwickler,@JakobDev@social.anoxinon.de
+page.codeberg.JakobDev.jdPixelUpscaler,jdPixelUpscaler,Entwickler,@JakobDev@social.anoxinon.de
+page.codeberg.JakobDev.jdProcessFileWatcher,jdProcessFileWatcher,Entwickler,@JakobDev@social.anoxinon.de
+page.codeberg.JakobDev.jdReplace,jdReplace,Entwickler,@JakobDev@social.anoxinon.de
+page.codeberg.JakobDev.jdSimpleAutostart,jdSimpleAutostart,Entwickler,@JakobDev@social.anoxinon.de
+page.codeberg.JakobDev.jdSystemMonitor,jdSystemMonitor,Entwickler,@JakobDev@social.anoxinon.de
+page.codeberg.dnkl.foot,foot,Entwickler,@dnkl@social.treehouse.systems
+page.codeberg.lk108.deltatouch,DeltaTouch,App,@deltatouch@social.tchncs.de
+page.codeberg.outfly.outfly,Outfly,App,@outfly@mastodon.social
+re.fossplant.songrec,SongRec,Entwickler,@fossplant@pouet.chapril.org
+re.rizin.cutter,Cutter,Entwickler,@rizin@fosstodon.org
+ro.hume.cosmin.ShoppingList,Shopping List,Entwickler,@cos@mstdn.ro
+ro.hume.cosmin.ShoppingList,Shopping List,Entwickler,@cosmin@social.linux.pizza
+rs.ruffle.Ruffle,Ruffle,App,@ruffle@mastodon.gamedev.place
+se.manyver.Manyverse,Manyverse Desktop,App,@manyver_se@fosstodon.org
+se.trixon.Mapollage,Mapollage,Entwickler,@trixon@fosstodon.org
+tv.kodi.Kodi,Kodi,App,@Kodi@mastodon.cloud
