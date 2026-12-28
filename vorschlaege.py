@@ -43,7 +43,19 @@ kein_mastodon = ("github.", "gitlab.", "codeberg.", "youtube.", "youtu.be",
                  "twitter.", "x.com", "facebook.", "instagram.", "reddit.",
                  "t.me", "discord.", "flathub.org", "wikipedia.",
                  "google.", "apple.", "microsoft.", "threads.net",
+                 "threads.com", "tiktok.com", "unsplash.com", "odysee.com",
+                 "unpkg.com", "figma.com", "replit.com", "repl.it",
+                 "afdian.com", "tiltify.com", "uxplanet.org",
                  "bsky.app", "medium.com", "patreon.", "opencollective.")
+
+# Diese Accounts stehen in Fusszeilen von Plattformen, nicht bei den Apps
+blockierte_accounts = {
+    "@codeberg@social.anoxinon.de",
+    "@sourceforge@fosstodon.org",
+    "@sourceforgestatus@fosstodon.org",
+    "@kde@floss.social",
+    "@kde@mastodon.technology",
+}
 
 def accounts_aus_text(text, nur_bekannte_server):
     gefunden = set()
