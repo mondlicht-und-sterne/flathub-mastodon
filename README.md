@@ -30,17 +30,3 @@ In der Liste steht bei jedem Account dabei, was er ist:
 
 - **App** – der offizielle Account der App selbst, zum Beispiel `@gajim@fosstodon.org`
 - **Entwickler** – der persönliche Account der Person, die die App macht
-
-## Mitmachen
-
-Du kennst einen Account, der hier fehlt? Dann trag ihn in die
-`mastodon.csv` ein, eine Zeile pro Account:
-
-```csv
-app_id,app_name,typ,mastodon
-org.gajim.Gajim,Gajim,App,@gajim@fosstodon.org
-```
-
-# flathub-mastodon
-
-Kdenlive wird nochmal auftauchen, weil ich die ID korrigiert habe, von org.kde.kdenlive.desktop zu org.kde.kdenlive. Für den Helfer sieht das wie eine neue App aus. Das reparieren wir im Helfer noch, zusammen mit den arabischen Namen.
