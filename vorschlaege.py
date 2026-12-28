@@ -15,6 +15,8 @@ for datei in ("mastodon.csv", "ignorierliste.csv"):
     try:
         with open(datei, encoding="utf-8") as f:
             for row in csv.DictReader(f):
+                if not row.get("app_id") or not row.get("mastodon"):
+                    continue
                 app_id = row["app_id"].removesuffix(".desktop")
                 vorhanden.add((app_id, row["mastodon"].lower()))
                 if datei == "mastodon.csv":
