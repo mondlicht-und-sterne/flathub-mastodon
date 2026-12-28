@@ -63,6 +63,8 @@ def accounts_aus_text(text, nur_bekannte_server):
         server = server.lower()
         if any(s in server for s in kein_mastodon):
             continue
+        if f"@{nutzer}@{server}".lower() in blockierte_accounts:
+            continue
         if nur_bekannte_server and not any(h in server for h in server_hinweise):
             continue
         gefunden.add(f"@{nutzer}@{server}")
