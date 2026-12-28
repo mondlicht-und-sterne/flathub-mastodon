@@ -57,6 +57,17 @@ blockierte_accounts = {
     "@kde@mastodon.technology",
 }
 
+def sicherheit(app_id, app_name, account):
+    nutzer = re.sub(r"[^a-z0-9]", "", account.split("@")[1].lower())
+    name = re.sub(r"[^a-z0-9]", "", app_name.lower())
+    if len(nutzer) >= 3 and (nutzer in name or name in nutzer):
+        return "sicher"
+    for teil in app_id.lower().split("."):
+        teil = re.sub(r"[^a-z0-9]", "", teil)
+        if len(teil) >= 4 and (teil in nutzer or nutzer in teil):
+            return "sicher"
+    return "prüfen"
+
 def accounts_aus_text(text, nur_bekannte_server):
     gefunden = set()
     for server, nutzer in url_muster.findall(text):
@@ -132,7 +143,8 @@ def besuche(eintrag):
     accounts = accounts_aus_text(html.unescape(seite), nur_bekannte_server=False)
     return [{
         "app_id": app_id, "app_name": app_name, "typ": "App",
-        "mastodon": account, "quelle": "Webseite",
+      "mastodon": account, "quelle": "Webseite",
+    "sicherheit": sicherheit(app_id, app_name, account),
     } for account in sorted(accounts)
         if (app_id, account.lower()) not in vorhanden]
 
@@ -145,7 +157,7 @@ with ThreadPoolExecutor(max_workers=20) as pool:
             print(f"  {fertig} von {len(webseiten)} Webseiten besucht...")
 
 with open("vorschlaege.csv", "w", newline="", encoding="utf-8") as f:
-    w = csv.DictWriter(f, fieldnames=["app_id", "app_name", "typ", "mastodon", "quelle"])
+    w = csv.DictWriter(f, fieldnames=["app_id", "app_name", "typ", "mastodon", "quelle", "sicherheit"])
     w.writeheader()
     w.writerows(treffer)
 
