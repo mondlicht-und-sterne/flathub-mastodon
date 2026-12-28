@@ -68,6 +68,13 @@ def sicherheit(app_id, app_name, account):
             return "sicher"
     return "prüfen"
 
+def typ_bestimmen(app_id, app_name, account):
+    nutzer = re.sub(r"[^a-z0-9]", "", account.split("@")[1].lower())
+    name = re.sub(r"[^a-z0-9]", "", app_name.lower())
+    if len(nutzer) >= 3 and (nutzer in name or name in nutzer):
+        return "App"
+    return "Entwickler"
+
 def accounts_aus_text(text, nur_bekannte_server):
     gefunden = set()
     for server, nutzer in url_muster.findall(text):
@@ -156,9 +163,33 @@ with ThreadPoolExecutor(max_workers=20) as pool:
         if fertig % 200 == 0:
             print(f"  {fertig} von {len(webseiten)} Webseiten besucht...")
 
-with open("vorschlaege.csv", "w", newline="", encoding="utf-8") as f:
-    w = csv.DictWriter(f, fieldnames=["app_id", "app_name", "typ", "mastodon", "quelle", "sicherheit"])
-    w.writeheader()
-    w.writerows(treffer)
+# Dubletten innerhalb eines Laufs entfernen, Typ und Sicherheit nachtragen
+einmalig = {}
+for t in treffer:
+    if not t.get("sicherheit"):
+        t["sicherheit"] = sicherheit(t["app_id"], t["app_name"], t["mastodon"])
+    t["typ"] = typ_bestimmen(t["app_id"], t["app_name"], t["mastodon"])
+    einmalig.setdefault((t["app_id"], t["mastodon"].lower()), t)
+treffer = list(einmalig.values())
 
-print(f"Fertig: {len(treffer)} Vorschlaege gefunden.")
+sichere = [t for t in treffer if t["sicherheit"] == "sicher"]
+pruefen = [t for t in treffer if t["sicherheit"] != "sicher"]
+
+with open("mastodon.csv", "a", newline="", encoding="utf-8") as datei:
+    schreiber = csv.DictWriter(
+        datei,
+        fieldnames=["app_id", "app_name", "typ", "mastodon"],
+        extrasaction="ignore",
+    )
+    schreiber.writerows(sichere)
+
+with open("vorschlaege.csv", "w", newline="", encoding="utf-8") as datei:
+    schreiber = csv.DictWriter(
+        datei,
+        fieldnames=["app_id", "app_name", "typ", "mastodon", "quelle", "sicherheit"],
+    )
+    schreiber.writeheader()
+    schreiber.writerows(pruefen)
+
+print(f"{len(sichere)} sichere in mastodon.csv übernommen, "
+      f"{len(pruefen)} in vorschlaege.csv zum Prüfen.")
