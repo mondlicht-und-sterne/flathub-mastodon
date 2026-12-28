@@ -1,11 +1,636 @@
 app_id,app_name,typ,mastodon,quelle
-com.a_chacon.chaski,Chaski,App,@chaskiapp@mastodon.social,Flathub-Daten
-de.leopoldluley.Clapgrep,Clapgrep,App,@luley@mastodon.online,Flathub-Daten
-de.wger.flutter,wger,App,@wger@fosstodon.org,Flathub-Daten
-dev.zelikos.rollit,Chance,App,@Akzel@mastodon.online,Flathub-Daten
-io.github.buonhobo.Katharsis,Katharsis,App,@buonhobo@fosstodon.org,Flathub-Daten
-io.github.cgueret.Scriptorium,Scriptorium,App,@christophegueret@mastodon.green,Flathub-Daten
-net.krafting.HexColordle,Hex Colordle,App,@hbons@mastodon.social,Flathub-Daten
-net.pcsx2.PCSX2,PCSX2,App,@PCSX2@mastodon.social,Flathub-Daten
-org.kde.kdenlive.desktop,كدنلايف,App,@kdenlive@floss.social,Flathub-Daten
-org.kde.krita,كريتا,App,@Krita@mastodon.art,Flathub-Daten
+app.comaps.comaps,CoMaps,App,@CoMaps@floss.social,Webseite
+app.fluxer.Fluxer,Fluxer,App,@fluxer@social.fluxer.com,Webseite
+app.organicmaps,Organic Maps,App,@organicmaps@fosstodon.org,Webseite
+app.organicmaps,Organic Maps,App,@organicmaps@www.tiktok.com,Webseite
+app.xmcl.voxelum,X Minecraft Launcher,App,@ci010@afdian.com,Webseite
+as.may.moat,Museum of All Things,App,@may.eclair@www.tiktok.com,Webseite
+best.ellie.StartupConfiguration,Startup Configuration,App,@Codeberg@social.anoxinon.de,Webseite
+ca.edestcroix.Recordbox,Recordbox,App,@Codeberg@social.anoxinon.de,Webseite
+ca.vlacroix.Tally,Tally,App,@vtrlx@mastodon.social,Webseite
+ca.vtrlx.Parchment,Parchment,App,@vtrlx@mastodon.social,Webseite
+ch.dragondreams.deigde,Dragengine IGDE,App,@DragonDreams@mastodon.gamedev.place,Webseite
+ch.dragondreams.delauncher,Dragengine Launcher,App,@DragonDreams@mastodon.gamedev.place,Webseite
+chat.simplex.simplex,SimpleX Chat,App,@simplex@mastodon.social,Webseite
+club.haroohie.SerialLoops,Serial Loops,App,@haroohie@tiktok.com,Webseite
+codes.merritt.adventurelist,Adventure List,App,@merritt@mastodon.social,Webseite
+com.adamcake.Bolt,Bolt Launcher,App,@Codeberg@social.anoxinon.de,Webseite
+com.agatanawrot.karambola,Karambola,App,@holypangolin@mastodon.social,Webseite
+com.bambulab.BambuStudio,Bambu Studio,App,@bambulab_official@www.tiktok.com,Webseite
+com.bandbinder.BandBinder,BandBinder,App,@bandbinder@www.threads.com,Webseite
+com.bandbinder.BandBinder,BandBinder,App,@bandbinder@www.tiktok.com,Webseite
+com.binarynonsense.acbr,ACBR,App,@binarynonsense@mastodon.social,Webseite
+com.bitwarden,Bitwarden Password Manager,App,@bitwarden@fosstodon.org,Webseite
+com.bitwig.BitwigStudio,Bitwig Studio,App,@bitwig_official@www.tiktok.com,Webseite
+com.blitterstudio.amiberry,Amiberry,App,@midwan@mastodon.social,Webseite
+com.blunix.currency_converter,Currency Converter,App,@blunixgmbh@mastodon.social,Webseite
+com.boxy_svg.BoxySVG,Boxy SVG,App,@boxysvg@mastodon.social,Webseite
+com.brave.Browser,Brave,App,@brave@mastodon.social,Webseite
+com.cassidyjames.clairvoyant,Clairvoyant,App,@cassidy@mastodon.blaede.family,Webseite
+com.cassidyjames.dippi,Dippi,App,@cassidy@mastodon.blaede.family,Webseite
+com.cassidyjames.plausible,Tally for Plausible,App,@cassidy@mastodon.blaede.family,Webseite
+com.cassidyjames.plausible,Tally for Plausible,App,@cassidyjames@unsplash.com,Webseite
+com.collaboraoffice.Office,Collabora Office,App,@CollaboraOffice@mastodon.social,Webseite
+com.danklinux.dankcalendar,Dux Calendar,App,@DuxLabs@mastodon.social,Webseite
+com.discordapp.Discord,Discord,App,@discord@www.tiktok.com,Webseite
+com.dygma.bazecor,Bazecor,App,@dygma.com@www.tiktok.com,Webseite
+com.fastmail.Fastmail,Fastmail,App,@fastmail@mastodon.social,Webseite
+com.github.dahenson.agenda,Agenda,App,@brainofdane@hachyderm.io,Webseite
+com.github.finefindus.eyedropper,Eyedropper,App,@FineFindus@floss.social,Webseite
+com.github.kmwallio.thiefmd,ThiefMD,App,@__matthoffman__@unsplash.com,Webseite
+com.github.kmwallio.thiefmd,ThiefMD,App,@brookecagle@unsplash.com,Webseite
+com.github.kmwallio.thiefmd,ThiefMD,App,@gaellemarcel@unsplash.com,Webseite
+com.github.kmwallio.thiefmd,ThiefMD,App,@tsueri@unsplash.com,Webseite
+com.github.lxgr_linux.pokete,Pokete,App,@lxgr-linux@replit.com,Webseite
+com.google.Chrome,Google Chrome,App,@googlechrome@www.tiktok.com,Webseite
+com.google.ChromeDev,Google Chrome (unstable),App,@googlechrome@www.tiktok.com,Webseite
+com.heroicgameslauncher.hgl,Heroic,App,@heroiclauncher@mastodon.social,Webseite
+com.holypangolin.Animatch,Animatch,App,@holypangolin@mastodon.social,Webseite
+com.icons8.Lunacy,Lunacy,App,@icons8.creative@www.tiktok.com,Webseite
+com.icons8.Lunacy,Lunacy,App,@icons8@uxplanet.org,Webseite
+com.icons8.Lunacy,Lunacy,App,@icons8@www.threads.com,Webseite
+com.inklestudios.Inky,Inky,App,@joethephish@mastodon.gamedev.place,Webseite
+com.inklestudios.Inky,Inky,App,@joningold@mastodon.gamedev.place,Webseite
+com.inventwithpython.flippy,Flippy,App,@AlSweigart@mastodon.social,Webseite
+com.invoiceninja.InvoiceNinja,Invoice Ninja,App,@appinvoiceninja@www.tiktok.com,Webseite
+com.invoiceninja.InvoiceNinja,Invoice Ninja,App,@invoiceninja@mastodon.social,Webseite
+com.irealpro.irealpro,iReal Pro,App,@iRealPro@mastodon.social,Webseite
+com.jetbrains.CLion,CLion,App,@jetbrains@www.tiktok.com,Webseite
+com.jetbrains.DataGrip,DataGrip,App,@jetbrains@www.tiktok.com,Webseite
+com.jetbrains.GoLand,GoLand,App,@jetbrains@www.tiktok.com,Webseite
+com.jetbrains.IntelliJ-IDEA-Community,IntelliJ IDEA OSS,App,@jetbrains@www.tiktok.com,Webseite
+com.jetbrains.IntelliJ-IDEA-Ultimate,IntelliJ IDEA,App,@jetbrains@www.tiktok.com,Webseite
+com.jetbrains.PhpStorm,PhpStorm,App,@jetbrains@www.tiktok.com,Webseite
+com.jetbrains.PyCharm-Community,PyCharm OSS,App,@jetbrains@www.tiktok.com,Webseite
+com.jetbrains.PyCharm-Community,PyCharm OSS,App,@mkennedy@fosstodon.org,Webseite
+com.jetbrains.PyCharm-Professional,PyCharm,App,@jetbrains@www.tiktok.com,Webseite
+com.jetbrains.PyCharm-Professional,PyCharm,App,@mkennedy@fosstodon.org,Webseite
+com.jetbrains.Rider,Rider,App,@jetbrains@www.tiktok.com,Webseite
+com.jetbrains.RubyMine,RubyMine,App,@jetbrains@www.tiktok.com,Webseite
+com.jetbrains.RustRover,RustRover,App,@jetbrains@www.tiktok.com,Webseite
+com.jetbrains.WebStorm,WebStorm,App,@jetbrains@www.tiktok.com,Webseite
+com.kristianduske.TrenchBroom,TrenchBroom,App,@trenchbroom@mastodon.gamedev.place,Webseite
+com.kymorphia.Daphne,Daphne,App,@Codeberg@social.anoxinon.de,Webseite
+com.locomalito.abbayedesmorts,L'Abbaye des morts,App,@locomalito@mastodon.gamedev.place,Webseite
+com.longbridgeapp.LongbridgePro,Longbridge Pro,App,@longbridge.sg@www.tiktok.com,Webseite
+com.lunarclient.LunarClient,Lunar Client,App,@LunarClient@www.tiktok.com,Webseite
+com.lunarclient.LunarClient,Lunar Client,App,@lunarclient@www.tiktok.com,Webseite
+com.lunarclient.LunarClient,Lunar Client,App,@tubbolive@tiltify.com,Webseite
+com.maplerain.telsis_translator_flutter,Telsis language translator,App,@ValkrenDarklock@repl.it,Webseite
+com.mardojai.DiccionarioLengua,Diccionario de la Lengua,App,@Codeberg@social.anoxinon.de,Webseite
+com.markwyner.ratio,Ratio,App,@markwyner@mas.to,Webseite
+com.mikrotik.WinBox,WinBox,App,@mikrotik@mikrotik.social,Webseite
+com.modrinth.ModrinthApp,Modrinth App,App,@modrinth@mastodon.social,Webseite
+com.mojang.Minecraft,Minecraft Launcher,App,@minecraft@www.tiktok.com,Webseite
+com.nextcloud.desktopclient.nextcloud,Nextcloud Desktop Client,App,@nextcloud@mastodon.xyz,Webseite
+com.nonpolynomial.intiface_central,Intiface Central,App,@buttplugio@buttplug.zone,Webseite
+com.notesnook.Notesnook,Notesnook,App,@notesnook@fosstodon.org,Webseite
+com.nuclearplayer.Nuclear,Nuclear,App,@nuclearplayer@fosstodon.org,Webseite
+com.obsproject.Studio,OBS Studio,App,@OBSProject@mastodon.social,Webseite
+com.onepassword.OnePassword,1Password,App,@1password@1password.social,Webseite
+com.opera.Opera,Opera,App,@opera.browser@www.tiktok.com,Webseite
+com.opera.Opera,Opera,App,@opera@www.tiktok.com,Webseite
+com.opera.opera-gx,Opera GX,App,@operagxofficial@www.tiktok.com,Webseite
+com.orama_interactive.Pixelorama,Pixelorama,App,@Pixelorama@mastodon.art,Webseite
+com.play0ad.zeroad,0 A.D.,App,@play0ad@mastodon.social,Webseite
+com.plexamp.Plexamp,Plexamp,App,@plex.tv@www.tiktok.com,Webseite
+com.pojtinger.felicitas.Sessions,Sessions,App,@pojntfx@mastodon.social,Webseite
+com.poppingmoon.aria,Aria for Misskey,App,@aria_app@misskey.io,Webseite
+com.poppingmoon.aria,Aria for Misskey,App,@sevenc_nanashi@voskey.icalo.net,Webseite
+com.rafaelmardojai.Blanket,Blanket,App,@rafaelmardojai@social.odka.org,Webseite
+com.rafaelmardojai.SharePreview,Share Preview,App,@rafaelmardojai@social.odka.org,Webseite
+com.rafaelmardojai.WebfontKitGenerator,Webfont Bundler,App,@rafaelmardojai@social.odka.org,Webseite
+com.recisio.karafun-premium,Karafun,App,@karafun_off@www.tiktok.com,Webseite
+com.remnote.RemNote,RemNote,App,@getremnote@www.tiktok.com,Webseite
+com.revolutionarygamesstudio.ThriveLauncher,Thrive,App,@Thrive_Game@mastodon.social,Webseite
+com.sciactive.QuickDAV,QuickDAV,App,@hperrin@port87.social,Webseite
+com.shatteredpixel.shatteredpixeldungeon,Shattered Pixel Dungeon,App,@ShatteredPixel@mastodon.gamedev.place,Webseite
+com.simutrans.Simutrans,Simutrans,App,@simutrans@fosstodon.org,Webseite
+com.slack.Slack,Slack,App,@slackhq@www.tiktok.com,Webseite
+com.snekstudio.Snekstudio,Snek Studio,App,@ExpiredPopsicle@vt.social,Webseite
+com.spacestation14.Launcher,Space Station 14,App,@spacestation14@mastodon.gamedev.place,Webseite
+com.squidservers.SquidServers,SquidServers,App,@squidservers@tiktok.com,Webseite
+com.steamgriddb.SGDBoop,SGDBoop,App,@SteamGridDB@mastodon.gamedev.place,Webseite
+com.super_productivity.SuperProductivity,Super Productivity,App,@superproductivity@mastodon.social,Webseite
+com.surfshark.Surfshark,Surfshark,App,@surfshark@www.tiktok.com,Webseite
+com.sweethome3d.Sweethome3d,Sweet Home 3D,App,@sweet_home.3d@www.tiktok.com,Webseite
+com.syntevo.SmartGit,SmartGit,App,@smartgit@techhub.social,Webseite
+com.syntevo.SmartSynchronize,SmartSynchronize,App,@smartgit@techhub.social,Webseite
+com.syntevo.SmartSynchronize,SmartSynchronize,App,@syntevo@techhub.social,Webseite
+com.tutanota.Tutanota,Tuta (Experimental),App,@Tutanota@mastodon.social,Webseite
+com.ulaa.Ulaa,Ulaa,App,@lottiefiles@unpkg.com,Webseite
+com.usebottles.bottles,Bottles,App,@usebottles.rss@mastodon.online,Webseite
+com.usebottles.bottles,Bottles,App,@usebottles@mastodon.online,Webseite
+com.visualstudio.code-oss,Code - OSS,App,@vscode@www.tiktok.com,Webseite
+com.visualstudio.code,Visual Studio Code,App,@vscode@www.tiktok.com,Webseite
+com.vivaldi.Vivaldi,Vivaldi,App,@Vivaldi@social.vivaldi.net,Webseite
+com.vivaldi.Vivaldi,Vivaldi,App,@jon@social.vivaldi.net,Webseite
+com.vivaldi.Vivaldi,Vivaldi,App,@mttaggart@infosec.exchange,Webseite
+com.zandronum.Zandronum,Zandronum,App,@zandronum@mastodon.gamedev.place,Webseite
+de.billardgl.Billardgl,Billiards,App,@sourceforge@fosstodon.org,Webseite
+de.billardgl.Billardgl,Billiards,App,@sourceforgestatus@fosstodon.org,Webseite
+de.linuxguides.RechnungsAssistent,Rechnungs-Assistent,App,@LinuxGuides@mastodon.social,Webseite
+de.linuxguides.RechnungsAssistent,Rechnungs-Assistent,App,@linux_guides@www.tiktok.com,Webseite
+de.mediathekview.MediathekView,MediathekView,App,@mediathekview@chirpi.de,Webseite
+de.nagstamon.nagstamon,Nagstamon,App,@nagstamon@fosstodon.org,Webseite
+de.schmidhuberj.DieBahn,Railway,App,@schmiddionmobile@fosstodon.org,Webseite
+de.schmidhuberj.Flare,Flare,App,@schmiddionmobile@fosstodon.org,Webseite
+de.schmidhuberj.tubefeeder,Pipeline,App,@schmiddionmobile@fosstodon.org,Webseite
+de.swsnr.pictureoftheday,Picture of the Day,App,@Codeberg@social.anoxinon.de,Webseite
+de.swsnr.turnon,Turn On,App,@Codeberg@social.anoxinon.de,Webseite
+de.til7701.Puzzled,Puzzled,App,@til7701@mastodon.social,Webseite
+de.wwwtech.gitte,Gitte,App,@Codeberg@social.anoxinon.de,Webseite
+de.z_ray.Facetracker,Facetracker,App,@Codeberg@social.anoxinon.de,Webseite
+de.z_ray.OptimusUI,OptimusUI,App,@ZRayEntertainment@mastodon.social,Webseite
+de.z_ray.OptimusUI,OptimusUI,App,@ZRayEntertainment@odysee.com,Webseite
+dev.appoutlet.DisCorkie,DisCorkie,App,@AppOutlet@mastodon.social,Webseite
+dev.appoutlet.DisCorkie,DisCorkie,App,@app.outlet@www.threads.com,Webseite
+dev.bragefuglseth.Fretboard,Fretboard,App,@bragefuglseth@sunny.garden,Webseite
+dev.fishies.godl,godl,App,@Codeberg@social.anoxinon.de,Webseite
+dev.geopjr.Tuba,Tuba,App,@Tuba@floss.social,Webseite
+dev.hdos.HDOS,HDOS,App,@videojs@unpkg.com,Webseite
+dev.linwood.butterfly,Linwood Butterfly,App,@Linwood@floss.social,Webseite
+dev.linwood.butterfly,Linwood Butterfly,App,@linwood@floss.social,Webseite
+dev.pulsar_edit.Pulsar,Pulsar,App,@pulsaredit@fosstodon.org,Webseite
+dev.slimevr.SlimeVR,SlimeVR,App,@SlimeVR@mastodon.social,Webseite
+dev.slimevr.SlimeVR,SlimeVR,App,@officialslimevr@www.tiktok.com,Webseite
+dev.tony4.subscribi,Subscribi,App,@Codeberg@social.anoxinon.de,Webseite
+es.danirod.Cartero,Cartero,App,@cartero@floss.social,Webseite
+eu.ad5001.LogarithmPlotter,LogarithmPlotter,App,@Ad5001@fosstodon.org,Webseite
+eu.binjr.binjr,binjr,App,@binjr@social.binjr.eu,Webseite
+eu.cichy1173.tabela,tabela,App,@Codeberg@social.anoxinon.de,Webseite
+eu.grimripper.grimripper,Grim Ripper,App,@tanuva@chaos.social,Webseite
+eu.opencloud.desktop.opencloud,OpenCloud Desktop,App,@OpenCloud@social.opencloud.eu,Webseite
+fi.skyjake.Lagrange,Lagrange,App,@jk@skyjake.fi,Webseite
+fi.skyjake.Lagrange,Lagrange,App,@lagrange@skyjake.fi,Webseite
+fm.cancel.Ripcord,Ripcord,App,@cancel@merveilles.town,Webseite
+fm.reaper.Reaper,Reaper,App,@justin@cockos.net,Webseite
+fm.reaper.Reaper,Reaper,App,@reaper@cockos.net,Webseite
+fm.reaper.Reaper,Reaper,App,@schwa@cockos.net,Webseite
+fm.reaper.Reaper,Reaper,App,@schwa@hachyderm.io,Webseite
+fr.ethal.tessera,Tessera,App,@Codeberg@social.anoxinon.de,Webseite
+fr.sgued.bodev,Bodev,App,@sgued@pouet.chapril.org,Webseite
+fr.sgued.ten_forward,Ten Forward,App,@sgued@pouet.chapril.org,Webseite
+games.zetsubou.AnAdventurersGallantry,An Adventurer's Gallantry,App,@zetsubougames@social.librem.one,Webseite
+games.zetsubou.HumanityMustPerish,Humanity Must Perish,App,@zetsubougames@social.librem.one,Webseite
+games.zetsubou.MaxMassacre,Max Massacre,App,@zetsubougames@social.librem.one,Webseite
+games.zetsubou.SablesGrimoireDemo,Sable's Grimoire (Demo),App,@zetsubougames@social.librem.one,Webseite
+games.zetsubou.WanderNoMore,Wander No More,App,@zetsubougames@social.librem.one,Webseite
+garden.turtle.Jellybean,Stockpile,App,@Codeberg@social.anoxinon.de,Webseite
+graphics.friction.Friction,Friction,App,@friction@floss.social,Webseite
+hu.irl.sysex-controls,SysEx Controls,App,@Codeberg@social.anoxinon.de,Webseite
+im.dino.Dino,Dino,App,@dino@fosstodon.org,Webseite
+im.fluffychat.Fluffychat,FluffyChat Matrix Messenger,App,@krille@troet.cafe,Webseite
+im.kaidan.kaidan,Kaidan,App,@kaidan@fosstodon.org,Webseite
+im.pidgin.Pidgin,Pidgin,App,@pidgin@fosstodon.org,Webseite
+in.cinny.Cinny,Cinny,App,@cinnyapp@fosstodon.org,Webseite
+info.beyondallreason.bar,Beyond All Reason,App,@popperjs@unpkg.com,Webseite
+io.defn.Franz,Franz,App,@franz_app@hachyderm.io,Webseite
+io.ente.auth,Ente Auth,App,@ente@fosstodon.org,Webseite
+io.ente.photos,Ente Photos,App,@ente@fosstodon.org,Webseite
+io.frama.tractor.carburetor,Carburetor,App,@tractor@defcon.social,Webseite
+io.freetubeapp.FreeTube,FreeTube,App,@FreeTube@fosstodon.org,Webseite
+io.gdevelop.ide,GDevelop,App,@gdevelop@www.tiktok.com,Webseite
+io.github.aerocyber.sitemarker,Sitemarker,App,@aerocyber@fosstodon.org,Webseite
+io.github.cxong.cdogs-sdl,C-Dogs SDL,App,@congusbongus@mastodon.gamedev.place,Webseite
+io.github.denzilferreira.asteroid_shooter,Asteroid Shooter,App,@denzilferreira@techhub.social,Webseite
+io.github.divverent.aaaaxy,AAAAXY,App,@divVerent@misskey.de,Webseite
+io.github.dosbox-staging,DOSBox Staging,App,@DOSBox_Staging@corteximplant.com,Webseite
+io.github.ec_.Quake3e.OpenArena,OpenArena,App,@openarena@mastodon.gamedev.place,Webseite
+io.github.finefindus.Hieroglyphic,Hieroglyphic,App,@FineFindus@floss.social,Webseite
+io.github.fizzyizzy05.binary,Binary,App,@fizzyizzy05@tech.lgbt,Webseite
+io.github.h8moss.progressive,Progressive,App,@thinkcly@www.figma.com,Webseite
+io.github.ladaapp.lada,Lada,App,@Codeberg@social.anoxinon.de,Webseite
+io.github.lluciocc.Vish,Vish,App,@Codeberg@social.anoxinon.de,Webseite
+io.github.revisto.drum-machine,Drum Machine,App,@revisto@mastodon.social,Webseite
+io.github.suchnsuch.Tangent,Tangent,App,@tangentnotes@indieapps.space,Webseite
+io.github.woelper.Oculante,Oculante,App,@eberhardgross@unsplash.com,Webseite
+io.github.woelper.Oculante,Oculante,App,@frstvisuals@unsplash.com,Webseite
+io.github.woelper.Oculante,Oculante,App,@mohsen_karimi@unsplash.com,Webseite
+io.gitlab.JBeaumont81.Etesync-Knotes,Etesync-Knotes,App,@Codeberg@social.anoxinon.de,Webseite
+io.gitlab.jazztickets.choria,choria,App,@choria@fosstodon.org,Webseite
+io.gitlab.librewolf-community,LibreWolf,App,@librewolf@chaos.social,Webseite
+io.gpt4all.gpt4all,GPT4ALL,App,@nomic_ai@www.tiktok.com,Webseite
+io.itch.itch,itch,App,@itchio@mastodon.gamedev.place,Webseite
+io.liri.Calculator,Liri Calculator,App,@liri@mastodon.cloud,Webseite
+io.liri.Text,Liri Text,App,@liri@mastodon.cloud,Webseite
+io.mango3d.LycheeSlicer,Lychee Slicer,App,@lychee3d@www.tiktok.com,Webseite
+io.neovim.nvim,Neovim,App,@neovim@hachyderm.io,Webseite
+io.sourceforge.xtrkcad_fork.xtrkcad,XTrackCAD,App,@sourceforge@fosstodon.org,Webseite
+io.sourceforge.xtrkcad_fork.xtrkcad,XTrackCAD,App,@sourceforgestatus@fosstodon.org,Webseite
+io.trezor.suite,Trezor Suite,App,@trezor.io_official@www.tiktok.com,Webseite
+io.vikunja.Vikunja,Vikunja,App,@vikunja@social.linux.pizza,Webseite
+it.cuteworks.pacmanlogviewer,Pacman Log Viewer,App,@gcala@fosstodon.org,Webseite
+it.fabiodistasio.AntaresSQL,Antares SQL,App,@AntaresSQL@fosstodon.org,Webseite
+md.obsidian.Obsidian,Obsidian,App,@obsidian@mas.to,Webseite
+me.fouquet.Stencil,Stencil,App,@Codeberg@social.anoxinon.de,Webseite
+me.nathandyer.Kepublicity,Kepublicity,App,@nathandyer@hachyderm.io,Webseite
+me.njean.shootingpactris,Shooting Pactris,App,@nicooo@framapiaf.org,Webseite
+moe.karaokes.mugen,Karaoke Mugen,App,@KaraokeMugen@shelter.moe,Webseite
+moe.liam.audimorf,Audimorf,App,@Codeberg@social.anoxinon.de,Webseite
+ms.air.Air,Air,App,@airmessenger@mastodon.social,Webseite
+net.carrotindustries.usbkvm,USBKVM,App,@azonenberg@ioc.exchange,Webseite
+net.carrotindustries.usbkvm,USBKVM,App,@foone@digipres.club,Webseite
+net.carrotindustries.usbkvm,USBKVM,App,@karotte@chaos.social,Webseite
+net.codelogistics.webapps,Web Apps,App,@Codeberg@social.anoxinon.de,Webseite
+net.cozic.joplin_desktop,Joplin,App,@joplinapp@mastodon.social,Webseite
+net.dengine.Doomsday,Doomsday Engine,App,@doomsday@skyjake.fi,Webseite
+net.dengine.Doomsday,Doomsday Engine,App,@jk@skyjake.fi,Webseite
+net.drawpile.drawpile,Drawpile,App,@drawpile@floss.social,Webseite
+net.fhannenheim.musicfetch,Musicfetch,App,@Codeberg@social.anoxinon.de,Webseite
+net.freerct.FreeRCT,FreeRCT,App,@FreeRCT@floss.social,Webseite
+net.huitsi.ParallelOverhead,Parallel Overhead,App,@Huitsi@mastodon.gamedev.place,Webseite
+net.huitsi.PhantomOverload,Phantom Overload,App,@Huitsi@mastodon.gamedev.place,Webseite
+net.jami.Jami,Jami,App,@Jami@mstdn.io,Webseite
+net.jami.Jami,Jami,App,@tryghost@unpkg.com,Webseite
+net.lutris.Lutris,Lutris,App,@lutris@fosstodon.org,Webseite
+net.mediaarea.AVIMetaEdit,AVI MetaEdit,App,@MediaArea@mastodon.social,Webseite
+net.mediaarea.BWFMetaEdit,BWF MetaEdit,App,@MediaArea@mastodon.social,Webseite
+net.mediaarea.DVAnalyzer,DV Analyzer,App,@MediaArea@mastodon.social,Webseite
+net.mediaarea.MOVMetaEdit,MOV MetaEdit,App,@MediaArea@mastodon.social,Webseite
+net.mediaarea.MediaConch,MediaConch,App,@MediaArea@mastodon.social,Webseite
+net.mediaarea.MediaInfo,MediaInfo,App,@MediaArea@mastodon.social,Webseite
+net.mediaarea.QCTools,QCTools,App,@MediaArea@mastodon.social,Webseite
+net.mullvad.MullvadBrowser,Mullvad Browser,App,@mullvadnet@mastodon.online,Webseite
+net.nmlgc.rec98.sh01,Shuusou Gyoku (Engine),App,@rec98@activitypub.nmlgc.net,Webseite
+net.openra.OpenRA,OpenRA,App,@openra@mastodon.social,Webseite
+net.pixieditor.PixiEditor,PixiEditor,App,@pixieditor@mastodon.social,Webseite
+net.pixieditor.PixiEditor,PixiEditor,App,@rive-app@unpkg.com,Webseite
+net.ptilouk.littlebrats,Little Brats!,App,@grisebouille@mastodon.art,Webseite
+net.ptilouk.littlebrats,Little Brats!,App,@ptiloukstudios@mstdn.games,Webseite
+net.ptilouk.nokta,Nokta,App,@grisebouille@mastodon.art,Webseite
+net.ptilouk.superfluous,Superfluous Returnz,App,@grisebouille@mastodon.art,Webseite
+net.ptilouk.superfluous,Superfluous Returnz,App,@ptiloukstudios@mstdn.games,Webseite
+net.sf.nootka,Nootka,App,@sourceforge@fosstodon.org,Webseite
+net.sf.nootka,Nootka,App,@sourceforgestatus@fosstodon.org,Webseite
+net.sourceforge.ExtremeTuxRacer,Extreme Tux Racer,App,@sourceforge@fosstodon.org,Webseite
+net.sourceforge.ExtremeTuxRacer,Extreme Tux Racer,App,@sourceforgestatus@fosstodon.org,Webseite
+net.sourceforge.Pdfedit,PDFedit,App,@sourceforge@fosstodon.org,Webseite
+net.sourceforge.Pdfedit,PDFedit,App,@sourceforgestatus@fosstodon.org,Webseite
+net.sourceforge.Teo,Teo,App,@sourceforge@fosstodon.org,Webseite
+net.sourceforge.Teo,Teo,App,@sourceforgestatus@fosstodon.org,Webseite
+net.sourceforge.audmes.audmes,audmes,App,@sourceforge@fosstodon.org,Webseite
+net.sourceforge.audmes.audmes,audmes,App,@sourceforgestatus@fosstodon.org,Webseite
+net.sourceforge.btanks,Battle Tanks,App,@sourceforge@fosstodon.org,Webseite
+net.sourceforge.btanks,Battle Tanks,App,@sourceforgestatus@fosstodon.org,Webseite
+net.sourceforge.ddrescueview,ddrescueview,App,@sourceforge@fosstodon.org,Webseite
+net.sourceforge.ddrescueview,ddrescueview,App,@sourceforgestatus@fosstodon.org,Webseite
+net.sourceforge.dmidiplayer,dmidiplayer,App,@sourceforge@fosstodon.org,Webseite
+net.sourceforge.dmidiplayer,dmidiplayer,App,@sourceforgestatus@fosstodon.org,Webseite
+net.sourceforge.mars-game,M.A.R.S. - A ridiculous shooter,App,@sourceforge@fosstodon.org,Webseite
+net.sourceforge.mars-game,M.A.R.S. - A ridiculous shooter,App,@sourceforgestatus@fosstodon.org,Webseite
+net.sourceforge.mcomix,MComix,App,@sourceforge@fosstodon.org,Webseite
+net.sourceforge.mcomix,MComix,App,@sourceforgestatus@fosstodon.org,Webseite
+net.sourceforge.molsketch,Molsketch,App,@sourceforge@fosstodon.org,Webseite
+net.sourceforge.molsketch,Molsketch,App,@sourceforgestatus@fosstodon.org,Webseite
+net.sourceforge.pdfchain,PDF Chain,App,@sourceforge@fosstodon.org,Webseite
+net.sourceforge.pdfchain,PDF Chain,App,@sourceforgestatus@fosstodon.org,Webseite
+net.sourceforge.qtpfsgui.LuminanceHDR,Luminance HDR,App,@sourceforge@fosstodon.org,Webseite
+net.sourceforge.qtpfsgui.LuminanceHDR,Luminance HDR,App,@sourceforgestatus@fosstodon.org,Webseite
+net.sourceforge.roccat.roccat-tools,Roccat-tools,App,@sourceforge@fosstodon.org,Webseite
+net.sourceforge.roccat.roccat-tools,Roccat-tools,App,@sourceforgestatus@fosstodon.org,Webseite
+net.sourceforge.wxEDID,wxEDID,App,@sourceforge@fosstodon.org,Webseite
+net.sourceforge.wxEDID,wxEDID,App,@sourceforgestatus@fosstodon.org,Webseite
+net.tidycustoms.Publii,Publii,App,@publii@mastodon.social,Webseite
+net.trowell.typesetter,Typesetter,App,@Codeberg@social.anoxinon.de,Webseite
+net.waterfox.waterfox,Waterfox,App,@Waterfox@mastodon.social,Webseite
+net.waterfox.waterfox,Waterfox,App,@waterfoxbrowser@www.threads.com,Webseite
+net.wz2100.wz2100,Warzone 2100,App,@warzone.2100@www.threads.com,Webseite
+net.wz2100.wz2100,Warzone 2100,App,@warzone2100@mastodon.social,Webseite
+network.loki.Session,Session Desktop,App,@session@mastodon.social,Webseite
+nl.andreasknoben.Laser,Laser,App,@Codeberg@social.anoxinon.de,Webseite
+nl.emphisia.icon,Iconic,App,@youpie@social.emphisia.nl,Webseite
+no.bragefuglseth.Keypunch,Keypunch,App,@bragefuglseth@sunny.garden,Webseite
+no.mifi.losslesscut,LosslessCut,App,@losslesscut@mastodon.social,Webseite
+one.naiara.Kuychi,K’uychi,App,@Codeberg@social.anoxinon.de,Webseite
+org._99managers.futsal-edition,99Managers Futsal,App,@99managers@mastodon.social,Webseite
+org.ardour.Ardour,Ardour,App,@ardour@fosstodon.org,Webseite
+org.arrl.trustedqsl,TrustedQSL,App,@sourceforge@fosstodon.org,Webseite
+org.arrl.trustedqsl,TrustedQSL,App,@sourceforgestatus@fosstodon.org,Webseite
+org.astermail.Mail,Aster Mail,App,@ALT43@mastodon.social,Webseite
+org.astermail.Mail,Aster Mail,App,@aster.privacy@www.tiktok.com,Webseite
+org.astermail.Mail,Aster Mail,App,@carloshr@lile.cl,Webseite
+org.astermail.Mail,Aster Mail,App,@hipsauerkraut@social.vivaldi.net,Webseite
+org.bleachbit.BleachBit,BleachBit,App,@bleachbit@mastodon.social,Webseite
+org.bunkus.mkvtoolnix-gui,MKVToolNix,App,@mosu@hachyderm.io,Webseite
+org.cataclysmdda.CataclysmDDA,Cataclysm: Dark Days Ahead,App,@itsmaya@social.treehouse.systems,Webseite
+org.cataclysmdda.CataclysmDDA,Cataclysm: Dark Days Ahead,App,@kevingranade@mastodon.gamedev.place,Webseite
+org.chipass.ChiPass,ChiPass,App,@Codeberg@social.anoxinon.de,Webseite
+org.cockpit_project.CockpitClient,Cockpit Client,App,@Cockpit@fosstodon.org,Webseite
+org.cryptomator.Cryptomator,Cryptomator,App,@cryptomator@mastodon.online,Webseite
+org.eclipse.Java,Eclipse IDE for Java Developers,App,@EclipseIDE@mastodon.social,Webseite
+org.freecad.FreeCAD,FreeCAD,App,@freecad@social.freecad.org,Webseite
+org.freeciv.gtk322,Freeciv gtk+-3.22 client,App,@freeciv@fosstodon.org,Webseite
+org.freeciv.gtk4,Freeciv gtk4 client,App,@freeciv@fosstodon.org,Webseite
+org.freeciv.qt,Freeciv Qt client,App,@freeciv@fosstodon.org,Webseite
+org.freeciv.sdl2,Freeciv SDL2 client,App,@freeciv@fosstodon.org,Webseite
+org.freedesktop.GstDebugViewer,GStreamer Debug Viewer,App,@GStreamer@floss.social,Webseite
+org.gaphor.Gaphor,Gaphor,App,@gaphor@fosstodon.org,Webseite
+org.geany.Geany,Geany,App,@GeanyIDE@social.milchreislieferei.de,Webseite
+org.gephi.Gephi,Gephi,App,@Gephi@vis.social,Webseite
+org.gimp.GIMP,GNU Image Manipulation Program,App,@GIMP@floss.social,Webseite
+org.gnuhealth.mygnuhealth,MyGNUHealth,App,@gnuhealth@mastodon.social,Webseite
+org.godotengine.Godot,Godot Engine,App,@godotengine@mastodon.gamedev.place,Webseite
+org.godotengine.Godot3,Godot 3,App,@godotengine@mastodon.gamedev.place,Webseite
+org.godotengine.Godot3Sharp,Godot 3 (C#/.NET),App,@godotengine@mastodon.gamedev.place,Webseite
+org.godotengine.GodotSharp,Godot Engine (C#/.NET),App,@godotengine@mastodon.gamedev.place,Webseite
+org.gtaf.quran,Al Quran (Tafsir & By Word),App,@greentechapps@www.tiktok.com,Webseite
+org.hdfgroup.HDFCompass,HDFCompass,App,@hdf5@fosstodon.org,Webseite
+org.hikounomizu.HikouNoMizu,Hikou no mizu,App,@hikounomizu@floss.social,Webseite
+org.indii.mendingwall,Mending Wall,App,@lawmurray@fosstodon.org,Webseite
+org.ioquake3.ioquake3,ioquake3,App,@ioquake3@mastodon.social,Webseite
+org.jabref.jabref,JabRef,App,@jabref@foojay.social,Webseite
+org.jaspstats.JASP,JASP,App,@JASPStats@fosstodon.org,Webseite
+org.kde.CrowTranslate,Crow Translate,App,@kde@floss.social,Webseite
+org.kde.akregator,Akregator,App,@kde@floss.social,Webseite
+org.kde.alligator,Alligator,App,@kde@floss.social,Webseite
+org.kde.amarok,Amarok,App,@kde@floss.social,Webseite
+org.kde.angelfish,Angelfish,App,@kde@floss.social,Webseite
+org.kde.arianna,Arianna,App,@arianna@kde.social,Webseite
+org.kde.arianna,Arianna,App,@kde@floss.social,Webseite
+org.kde.ark,Ark,App,@kde@floss.social,Webseite
+org.kde.artikulate,Artikulate,App,@kde@floss.social,Webseite
+org.kde.atlantik,Atlantik,App,@kde@floss.social,Webseite
+org.kde.audex,Audex,App,@kde@floss.social,Webseite
+org.kde.audiotube,AudioTube,App,@kde@floss.social,Webseite
+org.kde.blinken,Blinken,App,@kde@floss.social,Webseite
+org.kde.bomber,Bomber,App,@kde@floss.social,Webseite
+org.kde.bovo,Bovo,App,@kde@floss.social,Webseite
+org.kde.calindori,Calindori,App,@kde@floss.social,Webseite
+org.kde.chessament,Chessament,App,@kde@floss.social,Webseite
+org.kde.digikam,digiKam,App,@digikam@fosstodon.org,Webseite
+org.kde.dolphin,Dolphin,App,@kde@floss.social,Webseite
+org.kde.dragonplayer,Dragon Player,App,@kde@floss.social,Webseite
+org.kde.elisa,Elisa,App,@kde@floss.social,Webseite
+org.kde.falkon,Falkon,App,@kde@floss.social,Webseite
+org.kde.filelight,Filelight,App,@kde@floss.social,Webseite
+org.kde.francis,Francis,App,@kde@floss.social,Webseite
+org.kde.ghostwriter,ghostwriter,App,@kde@floss.social,Webseite
+org.kde.glaxnimate,Glaxnimate,App,@glax@floss.social,Webseite
+org.kde.glaxnimate,Glaxnimate,App,@kde@floss.social,Webseite
+org.kde.granatier,Granatier,App,@kde@floss.social,Webseite
+org.kde.gwenview,Gwenview,App,@kde@floss.social,Webseite
+org.kde.haruna,Haruna,App,@kde@floss.social,Webseite
+org.kde.iconexplorer,Icon Explorer,App,@kde@floss.social,Webseite
+org.kde.isoimagewriter,ISO Image Writer,App,@kde@floss.social,Webseite
+org.kde.itinerary,KDE Itinerary,App,@kde@floss.social,Webseite
+org.kde.juk,JuK,App,@kde@floss.social,Webseite
+org.kde.kalgebra,KAlgebra,App,@kde@floss.social,Webseite
+org.kde.kalk,Calculator,App,@kde@floss.social,Webseite
+org.kde.kalm,Kalm,App,@kde@floss.social,Webseite
+org.kde.kalzium,Kalzium,App,@kde@floss.social,Webseite
+org.kde.kanagram,Kanagram,App,@kde@floss.social,Webseite
+org.kde.kapman,Kapman,App,@kde@floss.social,Webseite
+org.kde.kasts,Kasts,App,@kde@floss.social,Webseite
+org.kde.kate,Kate,App,@kde@floss.social,Webseite
+org.kde.katomic,KAtomic,App,@kde@floss.social,Webseite
+org.kde.kbackup,KBackup,App,@kde@floss.social,Webseite
+org.kde.kblackbox,KBlackbox,App,@kde@floss.social,Webseite
+org.kde.kblocks,KBlocks,App,@kde@floss.social,Webseite
+org.kde.kbounce,KBounce,App,@kde@floss.social,Webseite
+org.kde.kbreakout,KBreakOut,App,@kde@floss.social,Webseite
+org.kde.kbruch,KBruch,App,@kde@floss.social,Webseite
+org.kde.kcalc,KCalc,App,@kde@floss.social,Webseite
+org.kde.kcharselect,KCharSelect,App,@kde@floss.social,Webseite
+org.kde.kclock,Clock,App,@kde@floss.social,Webseite
+org.kde.kcolorchooser,KColorChooser,App,@kde@floss.social,Webseite
+org.kde.kdevelop,KDevelop,App,@kde@floss.social,Webseite
+org.kde.kdf,KDiskFree,App,@kde@floss.social,Webseite
+org.kde.kdiamond,KDiamond,App,@kde@floss.social,Webseite
+org.kde.kdiff3,KDiff3,App,@kde@floss.social,Webseite
+org.kde.kdominate,KDominate,App,@kde@floss.social,Webseite
+org.kde.keepsecret,KeepSecret,App,@kde@floss.social,Webseite
+org.kde.keysmith,Keysmith,App,@kde@floss.social,Webseite
+org.kde.kfind,KFind,App,@kde@floss.social,Webseite
+org.kde.kfourinline,KFourInLine,App,@kde@floss.social,Webseite
+org.kde.kgeography,KGeography,App,@kde@floss.social,Webseite
+org.kde.kgeotag,KGeoTag,App,@kde@floss.social,Webseite
+org.kde.kgoldrunner,KGoldrunner,App,@kde@floss.social,Webseite
+org.kde.kgraphviewer,KGraphViewer,App,@kde@floss.social,Webseite
+org.kde.khangman,KHangMan,App,@kde@floss.social,Webseite
+org.kde.kid3,Kid3,App,@kde@floss.social,Webseite
+org.kde.kig,Kig,App,@kde@floss.social,Webseite
+org.kde.kigo,Kigo,App,@kde@floss.social,Webseite
+org.kde.killbots,Killbots,App,@kde@floss.social,Webseite
+org.kde.kiriki,Kiriki,App,@kde@floss.social,Webseite
+org.kde.kiten,Kiten,App,@kde@floss.social,Webseite
+org.kde.kjumpingcube,KJumpingCube,App,@kde@floss.social,Webseite
+org.kde.kleopatra,Kleopatra,App,@kde@floss.social,Webseite
+org.kde.klettres,KLettres,App,@kde@floss.social,Webseite
+org.kde.klickety,Klickety,App,@kde@floss.social,Webseite
+org.kde.klines,Kolor Lines,App,@kde@floss.social,Webseite
+org.kde.kmahjongg,KMahjongg,App,@kde@floss.social,Webseite
+org.kde.kmines,KMines,App,@kde@floss.social,Webseite
+org.kde.kmplot,KmPlot,App,@kde@floss.social,Webseite
+org.kde.kmymoney,KMyMoney,App,@kde@floss.social,Webseite
+org.kde.knavalbattle,Naval Battle,App,@kde@floss.social,Webseite
+org.kde.knetwalk,KNetWalk,App,@kde@floss.social,Webseite
+org.kde.knights,KNights,App,@kde@floss.social,Webseite
+org.kde.kodaskanna,Kodaskanna,App,@kde@floss.social,Webseite
+org.kde.koko,Koko,App,@kde@floss.social,Webseite
+org.kde.kolf,Kolf,App,@kde@floss.social,Webseite
+org.kde.kollision,Kollision,App,@kde@floss.social,Webseite
+org.kde.kolourpaint,KolourPaint,App,@kde@floss.social,Webseite
+org.kde.komodo,KomoDo,App,@kde@floss.social,Webseite
+org.kde.kompare,Kompare,App,@kde@floss.social,Webseite
+org.kde.konquest,Konquest,App,@kde@floss.social,Webseite
+org.kde.konsole,Konsole,App,@kde@floss.social,Webseite
+org.kde.kontact,Kontact,App,@kde@floss.social,Webseite
+org.kde.kontrast,Kontrast,App,@kde@floss.social,Webseite
+org.kde.konversation,Konversation,App,@kde@mastodon.technology,Webseite
+org.kde.kpat,KPatience,App,@kde@floss.social,Webseite
+org.kde.kphotoalbum,KPhotoAlbum,App,@kde@floss.social,Webseite
+org.kde.kreversi,KReversi,App,@kde@floss.social,Webseite
+org.kde.kronometer,Kronometer,App,@kde@floss.social,Webseite
+org.kde.kshisen,KShisen,App,@kde@floss.social,Webseite
+org.kde.ksirk,KsirK,App,@kde@floss.social,Webseite
+org.kde.ksnakeduel,KSnakeDuel,App,@kde@floss.social,Webseite
+org.kde.ksquares,KSquares,App,@kde@floss.social,Webseite
+org.kde.kst,Kst,App,@kde@floss.social,Webseite
+org.kde.kstars,KStars,App,@kde@floss.social,Webseite
+org.kde.ksudoku,KSudoku,App,@kde@floss.social,Webseite
+org.kde.kteatime,KTeaTime,App,@kde@floss.social,Webseite
+org.kde.ktimetracker,KTimeTracker,App,@kde@floss.social,Webseite
+org.kde.ktrip,KTrip,App,@kde@floss.social,Webseite
+org.kde.ktuberling,KTuberling,App,@kde@floss.social,Webseite
+org.kde.kturtle,KTurtle,App,@kde@floss.social,Webseite
+org.kde.kubrick,Kubrick,App,@kde@floss.social,Webseite
+org.kde.kwave,Kwave,App,@kde@floss.social,Webseite
+org.kde.kwi,Kwi,App,@kde@floss.social,Webseite
+org.kde.kwordquiz,WordQuiz,App,@kde@floss.social,Webseite
+org.kde.kwrite,KWrite,App,@kde@floss.social,Webseite
+org.kde.labplot,LabPlot,App,@LabPlot@floss.social,Webseite
+org.kde.lskat,LSkat,App,@kde@floss.social,Webseite
+org.kde.marknote,Marknote,App,@kde@floss.social,Webseite
+org.kde.massif-visualizer,Massif-Visualizer,App,@kde@floss.social,Webseite
+org.kde.merkuro,Merkuro,App,@kde@floss.social,Webseite
+org.kde.merkuro,Merkuro,App,@merkuro@kde.social,Webseite
+org.kde.minuet,Minuet,App,@kde@floss.social,Webseite
+org.kde.neochat,NeoChat,App,@kde@floss.social,Webseite
+org.kde.neochat,NeoChat,App,@neochat@kde.social,Webseite
+org.kde.okular.kirigami,Okular Mobile,App,@kde@floss.social,Webseite
+org.kde.okular,Okular,App,@kde@floss.social,Webseite
+org.kde.optiimage,OptiImage,App,@kde@floss.social,Webseite
+org.kde.palapeli,Palapeli,App,@kde@floss.social,Webseite
+org.kde.parley,Parley,App,@kde@floss.social,Webseite
+org.kde.peruse,Peruse,App,@kde@floss.social,Webseite
+org.kde.picmi,Picmi,App,@kde@floss.social,Webseite
+org.kde.plasmatube,PlasmaTube,App,@kde@floss.social,Webseite
+org.kde.qmlkonsole,QMLKonsole,App,@kde@floss.social,Webseite
+org.kde.qrca,Qrca,App,@kde@floss.social,Webseite
+org.kde.rocs,Rocs,App,@kde@floss.social,Webseite
+org.kde.ruqola,Ruqola,App,@kde@floss.social,Webseite
+org.kde.skanlite,Skanlite,App,@kde@floss.social,Webseite
+org.kde.skanpage,Skanpage,App,@kde@floss.social,Webseite
+org.kde.skrooge,Skrooge,App,@kde@floss.social,Webseite
+org.kde.telly-skout,Telly Skout,App,@kde@floss.social,Webseite
+org.kde.tokodon,Tokodon,App,@kde@floss.social,Webseite
+org.kde.tokodon,Tokodon,App,@tokodon@kde.social,Webseite
+org.kde.umbrello,Umbrello,App,@kde@floss.social,Webseite
+org.kde.vvave,Vvave,App,@kde@floss.social,Webseite
+org.kde.yakuake,Yakuake,App,@kde@floss.social,Webseite
+org.keepassxc.KeePassXC,KeePassXC,App,@keepassxc@fosstodon.org,Webseite
+org.keyoxide.Keyoxide,Keyoxide,App,@keyoxide@fosstodon.org,Webseite
+org.kicad.KiCad,KiCad,App,@kicad@fosstodon.org,Webseite
+org.kiwix,Kiwix,App,@kiwix@mastodon.social,Webseite
+org.libreoffice.LibreOffice,LibreOffice,App,@libreoffice@fosstodon.org,Webseite
+org.librepcb.LibrePCB,LibrePCB,App,@librepcb@fosstodon.org,Webseite
+org.localsend.localsend_app,LocalSend,App,@localsend@mastodon.social,Webseite
+org.manasource.Mana,The Mana Client,App,@mana@mastodon.gamedev.place,Webseite
+org.mapeditor.Tiled,Tiled,App,@tiled@floss.social,Webseite
+org.meshtastic.MeshtasticDesktop,Meshtastic Desktop,App,@meshtastic@mastodon.social,Webseite
+org.meshtastic.meshtasticd,Meshtastic,App,@meshtastic@mastodon.social,Webseite
+org.mixxx.Mixxx,Mixxx DJ Software,App,@mixxx@floss.social,Webseite
+org.mozilla.firefox,Firefox,App,@FirefoxOfficial@mastodon.social,Webseite
+org.mozilla.firefox,Firefox,App,@firefox@www.tiktok.com,Webseite
+org.mozilla.thunderbird,Thunderbird,App,@thunderbird@mastodon.online,Webseite
+org.mozilla.thunderbird_esr,Thunderbird ESR,App,@thunderbird@mastodon.online,Webseite
+org.mozilla.vpn,Mozilla VPN,App,@firefox@www.tiktok.com,Webseite
+org.mozilla.vpn,Mozilla VPN,App,@mozilla@mastodon.social,Webseite
+org.mozilla.vpn,Mozilla VPN,App,@mozilla@www.tiktok.com,Webseite
+org.naev.Naev,Naev,App,@naev@mastodon.gamedev.place,Webseite
+org.onionshare.OnionShare,OnionShare,App,@lockdownsystems@infosec.exchange,Webseite
+org.onlyoffice.desktopeditors,ONLYOFFICE Desktop Editors,App,@ONLYOFFICE@fosstodon.org,Webseite
+org.onlyoffice.desktopeditors,ONLYOFFICE Desktop Editors,App,@only_office@www.tiktok.com,Webseite
+org.openandroidinstaller.OpenAndroidInstaller,OpenAndroidInstaller,App,@openandroidinstaller@fosstodon.org,Webseite
+org.openchemistry.Avogadro2,Avogadro,App,@avogadrochem@fosstodon.org,Webseite
+org.openmw.OpenMW,OpenMW,App,@openmw@mastodon.gamedev.place,Webseite
+org.openrgb.OpenRGB,OpenRGB,App,@OpenRGB@floss.social,Webseite
+org.openscad.OpenSCAD,OpenSCAD,App,@OpenSCAD@floss.social,Webseite
+org.prismlauncher.PrismLauncher,Prism Launcher,App,@PrismLauncher@floss.social,Webseite
+org.processing.processingide,Processing IDE,App,@processing@mastodon.social,Webseite
+org.profex_xrd.Profex,Profex,App,@ProfexTutorials@odysee.com,Webseite
+org.pydpainter.PyDPainter,PyDPainter,App,@PyDPainter@mastodon.social,Webseite
+org.qgis.qgis,QGIS Desktop,App,@qgis@fosstodon.org,Webseite
+org.qgis.qgis,QGIS Desktop,App,@qgis@fosstodon.org,Webseite
+org.qownnotes.QOwnNotes,QOwnNotes,App,@patrizio@social.qownnotes.org,Webseite
+org.qownnotes.QOwnNotes,QOwnNotes,App,@qownnotes@social.qownnotes.org,Webseite
+org.racket_lang.Racket,Racket,App,@racketlang@functional.cafe,Webseite
+org.radare.iaito,Iaito,App,@radareorg@infosec.exchange,Webseite
+org.rolisteam.rolisteam,Rolisteam RPG Client,App,@kde@floss.social,Webseite
+org.scummvm.ScummVM,ScummVM,App,@scummvm@manitu.social,Webseite
+org.selfprivacy.selfprivacy,SelfPrivacy,App,@selfprivacy@fedi.selfprivacy.org,Webseite
+org.signal.Signal,Signal Desktop,App,@signalapp@mastodon.world,Webseite
+org.simondalvai.ball2box,Ball2Box,App,@dulvui@mastodon.social,Webseite
+org.simondalvai.pocket-broomball,Pocket Broomball,App,@dulvui@mastodon.social,Webseite
+org.siril.Siril,Siril,App,@Siril_Official@mastodon.social,Webseite
+org.solarus_games.solarus.Launcher,Solarus Launcher,App,@solarus@mastodon.gamedev.place,Webseite
+org.srb2.SRB2,Sonic Robo Blast 2,App,@SonicTeamJr@social.do.srb2.org,Webseite
+org.supertuxproject.SuperTux,SuperTux,App,@supertux@floss.social,Webseite
+org.tenacityaudio.Tenacity,Tenacity,App,@tenacity@floss.social,Webseite
+org.thentrythis.Samplebrain,Samplebrain,App,@thentrythis@social.thentrythis.org,Webseite
+org.tropy.Tropy,Tropy,App,@tropy@fosstodon.org,Webseite
+org.tryton.Tryton-70,Tryton 7.0,App,@tryton@fosstodon.org,Webseite
+org.tryton.Tryton-80,Tryton 8.0,App,@tryton@fosstodon.org,Webseite
+org.tryton.Tryton-82,Tryton 8.2,App,@tryton@fosstodon.org,Webseite
+org.unifiedpush.Troubleshooter,UnifiedPush Troubleshooter,App,@unifiedpush@fosstodon.org,Webseite
+org.videolan.VLC,VLC,App,@videolan@floss.social,Webseite
+org.viking.Viking,Viking,App,@sourceforge@fosstodon.org,Webseite
+org.viking.Viking,Viking,App,@sourceforgestatus@fosstodon.org,Webseite
+org.wesnoth.Wesnoth,Battle for Wesnoth,App,@wesnoth@fosstodon.org,Webseite
+org.wezfurlong.wezterm,WezTerm,App,@wez@fosstodon.org,Webseite
+org.wezfurlong.wezterm,WezTerm,App,@wez@social.treehouse.systems,Webseite
+org.wireshark.Wireshark,Wireshark,App,@wireshark@ioc.exchange,Webseite
+org.xfce.mousepad,Mousepad,App,@xfce@floss.social,Webseite
+org.zotero.Zotero,Zotero,App,@zotero@fosstodon.org,Webseite
+org.zulip.Zulip,Zulip,App,@zulip@fosstodon.org,Webseite
+page.codeberg.DrRac27.Karoto,Karoto Shopping List,App,@Codeberg@social.anoxinon.de,Webseite
+page.codeberg.JakobDev.CCLite,CCLite,App,@Codeberg@social.anoxinon.de,Webseite
+page.codeberg.JakobDev.jdAnimatedImageEditor,jdAnimatedImageEditor,App,@Codeberg@social.anoxinon.de,Webseite
+page.codeberg.JakobDev.jdAppStreamEdit,jdAppStreamEdit,App,@JakobDev@social.anoxinon.de,Webseite
+page.codeberg.JakobDev.jdDBusDebugger,jdDBusDebugger,App,@JakobDev@social.anoxinon.de,Webseite
+page.codeberg.JakobDev.jdDesktopEntryEdit,jdDesktopEntryEdit,App,@JakobDev@social.anoxinon.de,Webseite
+page.codeberg.JakobDev.jdDiff,jdDiff,App,@Codeberg@social.anoxinon.de,Webseite
+page.codeberg.JakobDev.jdEolConverter,jdEolConverter,App,@Codeberg@social.anoxinon.de,Webseite
+page.codeberg.JakobDev.jdFlatpakSnapshot,jdFlatpakSnapshot,App,@JakobDev@social.anoxinon.de,Webseite
+page.codeberg.JakobDev.jdMacroPlayer,jdMacroPlayer,App,@JakobDev@social.anoxinon.de,Webseite
+page.codeberg.JakobDev.jdMinecraftLauncher,jdMinecraftLauncher,App,@JakobDev@social.anoxinon.de,Webseite
+page.codeberg.JakobDev.jdMrpackInstaller,jdMrpackInstaller,App,@Codeberg@social.anoxinon.de,Webseite
+page.codeberg.JakobDev.jdNBTExplorer,jdNBTExplorer,App,@JakobDev@social.anoxinon.de,Webseite
+page.codeberg.JakobDev.jdPermissionStoreEdit,jdPermissionStoreEdit,App,@JakobDev@social.anoxinon.de,Webseite
+page.codeberg.JakobDev.jdPixelUpscaler,jdPixelUpscaler,App,@JakobDev@social.anoxinon.de,Webseite
+page.codeberg.JakobDev.jdProcessFileWatcher,jdProcessFileWatcher,App,@JakobDev@social.anoxinon.de,Webseite
+page.codeberg.JakobDev.jdReplace,jdReplace,App,@JakobDev@social.anoxinon.de,Webseite
+page.codeberg.JakobDev.jdSimpleAutostart,jdSimpleAutostart,App,@JakobDev@social.anoxinon.de,Webseite
+page.codeberg.JakobDev.jdSystemMonitor,jdSystemMonitor,App,@JakobDev@social.anoxinon.de,Webseite
+page.codeberg.JakobDev.jdTextEdit,jdTextEdit,App,@Codeberg@social.anoxinon.de,Webseite
+page.codeberg.bjawebos.Filmbook,Filmbook,App,@Codeberg@social.anoxinon.de,Webseite
+page.codeberg.censor.Censor,Censor,App,@Codeberg@social.anoxinon.de,Webseite
+page.codeberg.cozyowl.OpaqueFiles,OpaqueFiles,App,@Codeberg@social.anoxinon.de,Webseite
+page.codeberg.dnkl.foot,foot,App,@Codeberg@social.anoxinon.de,Webseite
+page.codeberg.dnkl.foot,foot,App,@dnkl@social.treehouse.systems,Webseite
+page.codeberg.dudenix.escritoire,Escritoire,App,@Codeberg@social.anoxinon.de,Webseite
+page.codeberg.friedrich.DND-Dice-Roller,DND Dice Roller,App,@Codeberg@social.anoxinon.de,Webseite
+page.codeberg.grinka.Transition,Transition,App,@Codeberg@social.anoxinon.de,Webseite
+page.codeberg.gwync.glerm,Glerm,App,@Codeberg@social.anoxinon.de,Webseite
+page.codeberg.ilijaculap.snux,Snux,App,@Codeberg@social.anoxinon.de,Webseite
+page.codeberg.impromptux.ytdl-gui,Yt Downloader,App,@Codeberg@social.anoxinon.de,Webseite
+page.codeberg.jaerrib.RNGremlin,RNGremlin,App,@Codeberg@social.anoxinon.de,Webseite
+page.codeberg.jaerrib.attack-vector-alpha,Attack Vector Alpha,App,@Codeberg@social.anoxinon.de,Webseite
+page.codeberg.jaerrib.wightwatch_keep,Wightwatch Keep,App,@Codeberg@social.anoxinon.de,Webseite
+page.codeberg.lazyt.ubpm,Universal Blood Pressure Manager,App,@Codeberg@social.anoxinon.de,Webseite
+page.codeberg.libre_menu_editor.LibreMenuEditor,Main Menu,App,@Codeberg@social.anoxinon.de,Webseite
+page.codeberg.lk108.deltatouch,DeltaTouch,App,@Codeberg@social.anoxinon.de,Webseite
+page.codeberg.lk108.deltatouch,DeltaTouch,App,@deltatouch@social.tchncs.de,Webseite
+page.codeberg.lo_vely.Nucleus,Nucleus,App,@Codeberg@social.anoxinon.de,Webseite
+page.codeberg.n_malo.Luppolo,Luppolo,App,@Codeberg@social.anoxinon.de,Webseite
+page.codeberg.ostfriese4.Untis,Untix,App,@Codeberg@social.anoxinon.de,Webseite
+page.codeberg.outfly.outfly,Outfly,App,@Codeberg@social.anoxinon.de,Webseite
+page.codeberg.outfly.outfly,Outfly,App,@outfly@mastodon.social,Webseite
+page.codeberg.papojari.Find_Billy,Find Billy!,App,@Codeberg@social.anoxinon.de,Webseite
+page.codeberg.petsoi.coronet,Coronet,App,@Codeberg@social.anoxinon.de,Webseite
+page.codeberg.petsoi.griddle,Griddle,App,@Codeberg@social.anoxinon.de,Webseite
+page.codeberg.petsoi.pully,Pully,App,@Codeberg@social.anoxinon.de,Webseite
+page.codeberg.petsoi.scribble,Scribble,App,@Codeberg@social.anoxinon.de,Webseite
+page.codeberg.petsoi.words,Words!,App,@Codeberg@social.anoxinon.de,Webseite
+page.codeberg.sesivany.Meshy,Meshy,App,@Codeberg@social.anoxinon.de,Webseite
+page.codeberg.snensmens.Chapterize,Chapterize,App,@Codeberg@social.anoxinon.de,Webseite
+page.codeberg.tahoso.azul-box,Azul Box,App,@Codeberg@social.anoxinon.de,Webseite
+page.codeberg.vendillah.GamepadMirror,Gamepad Mirror,App,@Codeberg@social.anoxinon.de,Webseite
+place.derpy.ketchup,Ketchup,App,@CeruleanDerpo@wetdry.world,Webseite
+re.fossplant.hammerfest,The Caverns of Hammerfest,App,@Codeberg@social.anoxinon.de,Webseite
+re.fossplant.songrec,SongRec,App,@fossplant@pouet.chapril.org,Webseite
+re.rizin.cutter,Cutter,App,@rizin@fosstodon.org,Webseite
+re.sonny.Commit,Commit,App,@bugaevc@floss.social,Webseite
+re.sonny.Tangram,Tangram,App,@TechHut@odysee.com,Webseite
+re.sonny.Workbench,Workbench,App,@TheEvilSkeleton@fosstodon.org,Webseite
+re.sonny.Workbench,Workbench,App,@agavi@floss.social,Webseite
+re.sonny.Workbench,Workbench,App,@waimus@mastodon.online,Webseite
+ro.hume.cosmin.ShoppingList,Shopping List,App,@cos@mstdn.ro,Webseite
+ro.hume.cosmin.ShoppingList,Shopping List,App,@cosmin@social.linux.pizza,Webseite
+rs.ruffle.Ruffle,Ruffle,App,@ruffle.rs@www.tiktok.com,Webseite
+rs.ruffle.Ruffle,Ruffle,App,@ruffle@mastodon.gamedev.place,Webseite
+se.manyver.Manyverse,Manyverse Desktop,App,@manyver_se@fosstodon.org,Webseite
+se.sjoerd.lockpicker,Lockpicker,App,@Codeberg@social.anoxinon.de,Webseite
+se.trixon.Mapollage,Mapollage,App,@trixon@fosstodon.org,Webseite
+sh.tat.bpmdetect,BPM Detect,App,@Tatsh@hostux.social,Webseite
+space.gaiasky.GaiaSky,Gaia Sky,App,@jumpinglangur@mastodon.social,Webseite
+tech.keyforge.keyforge_master,KeyForge Master,App,@keyforge__@www.tiktok.com,Webseite
+tv.kodi.Kodi,Kodi,App,@Kodi@mastodon.cloud,Webseite
+tv.plex.PlexDesktop,Plex,App,@plex.tv@www.tiktok.com,Webseite
+tv.plex.PlexHTPC,Plex HTPC,App,@plex.tv@www.tiktok.com,Webseite
+uk.co.easysmartapps.WeatherWidget,WeatherWidget,App,@easysmartapps@www.threads.com,Webseite
+uno.platform.uno-calculator,Uno Calculator,App,@dotlottie@unpkg.com,Webseite
+xyz.slothlife.Diveboard,Diveboard,App,@Codeberg@social.anoxinon.de,Webseite
+xyz.slothlife.Jogger,Jogger,App,@Codeberg@social.anoxinon.de,Webseite
+xyz.tytanium.DoorKnocker,Door Knocker,App,@Codeberg@social.anoxinon.de,Webseite
