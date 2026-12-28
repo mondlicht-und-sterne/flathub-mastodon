@@ -1,4 +1,23 @@
-app_id,app_name,grund
+app_id,app_name,grund,mastodon
 net.lrclib.lrcget,LRCGET,Kein Mastodon-Account gefunden
 io.mpv.Mpv,mpv,Kein Mastodon-Account gefunden
 io.github.forkgram.tdesktop,Forkgram,Kein Mastodon-Account gefunden
+com.inklestudios.Inky,Inky,Zweitentwickler,@joethephish@mastodon.gamedev.place
+com.jetbrains.PyCharm-Community,PyCharm OSS,falscher Account,@mkennedy@fosstodon.org
+com.jetbrains.PyCharm-Professional,PyCharm,falscher Account,@mkennedy@fosstodon.org
+com.syntevo.SmartSynchronize,SmartSynchronize,Schwesterprodukt,@smartgit@techhub.social
+com.vivaldi.Vivaldi,Vivaldi,App-Account reicht,@jon@social.vivaldi.net
+com.vivaldi.Vivaldi,Vivaldi,falscher Account,@mttaggart@infosec.exchange
+fm.reaper.Reaper,Reaper,Zweitentwickler,@schwa@cockos.net
+fm.reaper.Reaper,Reaper,Zweitentwickler,@schwa@hachyderm.io
+net.ptilouk.littlebrats,Little Brats!,Zeichnerin,@grisebouille@mastodon.art
+net.ptilouk.nokta,Nokta,Zeichnerin,@grisebouille@mastodon.art
+net.ptilouk.superfluous,Superfluous Returnz,Zeichnerin,@grisebouille@mastodon.art
+org.astermail.Mail,Aster Mail,falscher Account,@ALT43@mastodon.social
+org.astermail.Mail,Aster Mail,falscher Account,@carloshr@lile.cl
+org.astermail.Mail,Aster Mail,falscher Account,@hipsauerkraut@social.vivaldi.net
+org.cataclysmdda.CataclysmDDA,Cataclysm: Dark Days Ahead,Zweitentwickler,@itsmaya@social.treehouse.systems
+re.sonny.Commit,Commit,Mitwirkender,@bugaevc@floss.social
+re.sonny.Workbench,Workbench,Mitwirkender,@TheEvilSkeleton@fosstodon.org
+re.sonny.Workbench,Workbench,Mitwirkender,@agavi@floss.social
+re.sonny.Workbench,Workbench,Mitwirkender,@waimus@mastodon.online
